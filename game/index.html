@@ -17,7 +17,7 @@ body{font-family:Georgia,'Times New Roman',serif;background:#120826;color:var(--
 button{font-family:inherit;cursor:pointer}
 .btn{background:linear-gradient(#ffd35c,#f59e0b);color:#3a1c05;border:3px solid #7c2d12;border-radius:14px;padding:10px 22px;font-size:19px;font-weight:900;letter-spacing:.04em;box-shadow:0 5px 0 #7c2d12,0 10px 22px #0008}
 .btn:hover{filter:brightness(1.08)} .btn:active{transform:translateY(3px);box-shadow:0 2px 0 #7c2d12}
-.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn:disabled{opacity:.55;cursor:not-allowed;filter:grayscale(.45)}
 .btn.red{background:linear-gradient(#ff7a5c,#d92c1c);color:#fff;border-color:#5f0f08;box-shadow:0 5px 0 #5f0f08}
 .btn.ghost{background:#2a1458cc;color:#ffe9b0;border-color:#ffb52e;box-shadow:none}
 /* ---------- title / end screens ---------- */
@@ -42,9 +42,9 @@ button{font-family:inherit;cursor:pointer}
 .title-btns{margin-top:11px;display:flex;gap:16px;align-items:center}
 .howto{position:absolute;inset:0;z-index:40;background:#120826e8;display:none;align-items:center;justify-content:center}
 .howto.open{display:flex}
-.howto .card{background:#fff8e6;color:var(--ink);width:760px;border-radius:20px;padding:28px 34px;box-shadow:0 24px 60px #000}
-.howto h2{font-size:32px;margin-bottom:12px;color:#7c2d12}
-.howto li{font-size:18px;line-height:1.5;margin:7px 0 7px 22px}
+.howto .card{background:#fff8e6;color:var(--ink);width:840px;max-height:664px;overflow:auto;border-radius:20px;padding:20px 32px;box-shadow:0 24px 60px #000}
+.howto h2{font-size:28px;margin-bottom:8px;color:#7c2d12}
+.howto li{font-size:16px;line-height:1.4;margin:5px 0 5px 22px}
 .end-title{font-size:62px;color:#fff3d6;text-shadow:0 3px 0 #b45309,0 7px 0 #7c2d12,0 14px 34px #000;text-align:center;font-variant:small-caps}
 .end-panel{margin-top:18px;width:880px;background:#1d0f42f5;border:2px solid #ffb52e88;border-radius:18px;padding:16px 22px;box-shadow:0 14px 30px #0009}
 .end-panel .row{display:flex;gap:18px;align-items:center}
@@ -53,7 +53,8 @@ button{font-family:inherit;cursor:pointer}
 .end-stat{background:#fff8e6;color:var(--ink);border-radius:12px;padding:8px 20px;text-align:center;min-width:150px}
 .end-stat .v{font-size:27px;font-weight:900;color:#b45309;line-height:1.1}
 .end-stat .k{font-size:12.5px;letter-spacing:.12em;font-weight:700;color:#8a6a45}
-.end-dealers{display:flex;gap:12px;justify-content:center;margin-top:14px}
+.end-dealers{display:flex;gap:12px;justify-content:center;margin-top:12px}
+#end-extra{text-align:center;color:#d8c7ff;font-size:14.5px;font-style:italic;margin-top:10px;line-height:1.45}
 .end-dealer{width:150px;text-align:center;opacity:.45;filter:grayscale(.85)}
 .end-dealer.beaten{opacity:1;filter:none}
 .end-dealer img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #ffb52e}
@@ -81,9 +82,9 @@ button{font-family:inherit;cursor:pointer}
 .hpbar{height:17px;background:#120826;border:2px solid #ffb52e66;border-radius:999px;margin-top:7px;overflow:hidden;position:relative}
 .hpfill{height:100%;background:linear-gradient(90deg,#d92c1c,#ff7a5c);transition:width .5s}
 .hptext{position:absolute;inset:0;text-align:center;font-size:13px;font-weight:900;color:#fff;text-shadow:0 1px 3px #000;line-height:15px}
-#intent{width:300px;background:#fff8e6;color:var(--ink);border-radius:16px;padding:11px 15px;box-shadow:0 12px 26px #0009}
+#intent{width:300px;background:#fff8e6;color:var(--ink);border-radius:16px;padding:9px 14px;box-shadow:0 12px 26px #0009;overflow:hidden}
 #intent h3{font-size:15px;letter-spacing:.14em;color:#b45309}
-#intent p{font-size:16.5px;line-height:1.35;margin-top:3px}
+#intent p{font-size:15px;line-height:1.28;margin-top:2px}
 #intent .fake-note{color:#b91c1c;font-weight:700}
 #stalls{position:absolute;left:16px;top:196px;width:912px;height:242px;display:flex;gap:16px}
 .stall{flex:1;position:relative;border-radius:16px;background:linear-gradient(#3a1c10cc,#241008e6);border:2px solid #8a5a2b;box-shadow:0 14px 28px #000a;padding:34px 10px 10px}
@@ -111,13 +112,13 @@ button{font-family:inherit;cursor:pointer}
 .pcard.small .art{height:46px}
 
 .pcard .art img{width:100%;height:100%;object-fit:cover;object-position:50% 46%;display:block}
-.pcard .nm{white-space:normal;font-weight:900;font-size:14.5px;line-height:1.12;margin-top:5px;min-height:32px}
-.pcard.small .nm{font-size:12.5px;min-height:28px;margin-top:3px}
+.pcard .nm{white-space:normal;font-weight:900;font-size:13.5px;line-height:1.1;margin-top:4px;min-height:30px}
+.pcard.small .nm{font-size:11.5px;min-height:26px;margin-top:3px}
 .pcard .suit{font-size:9.5px;font-weight:900;letter-spacing:0;white-space:nowrap}
-.pcard .ab{white-space:normal;font-size:12px;line-height:1.2;color:#4a2c10;margin-top:2px;padding-right:25px}
-.pcard.small .ab{font-size:12.5px;font-weight:700}
+.pcard .ab{white-space:normal;font-size:11.5px;line-height:1.18;color:#4a2c10;margin-top:2px;padding-right:24px}
+.pcard.small .ab{font-size:11px;font-weight:700}
 .pcard.small .suit{font-size:8.8px;letter-spacing:-.03em}
-.pcard .stamp{position:absolute;right:6px;bottom:6px;width:30px;height:30px;border:2.5px solid #b91c1c99;border-radius:50%;color:#b91c1c99;font-size:9px;font-weight:900;display:flex;align-items:center;justify-content:center;transform:rotate(-12deg);letter-spacing:.02em}
+.pcard .stamp{position:absolute;right:5px;bottom:5px;width:27px;height:27px;border:2.5px solid #b91c1c99;border-radius:50%;color:#b91c1c99;font-size:9px;font-weight:900;display:flex;align-items:center;justify-content:center;transform:rotate(-12deg);letter-spacing:.02em}
 .pcard .shadowbar{position:absolute;left:8px;right:8px;bottom:5px;height:5px;border-radius:3px;background:#0002}
 .pcard.selectable{cursor:pointer}.pcard.selectable:hover{transform:translateY(-10px) rotate(-1deg)}
 .pcard.selected{transform:translateY(-14px);box-shadow:0 0 0 4px #ffd35c,0 18px 30px #000c}
@@ -163,12 +164,12 @@ button{font-family:inherit;cursor:pointer}
 .floaty{position:absolute;font-size:30px;font-weight:900;pointer-events:none;z-index:50;text-shadow:0 3px 8px #000;animation:rise 1.4s ease-out forwards}
 @keyframes rise{to{transform:translateY(-64px);opacity:0}}
 .shake{animation:shake .45s}
-#title-fan{position:absolute;right:30px;top:158px;width:300px;height:238px;z-index:2;pointer-events:none}
-#title-fan .pcard{position:absolute;width:120px;height:166px;box-shadow:0 18px 34px #000c}
+#title-fan{position:absolute;right:26px;top:132px;width:292px;height:216px;z-index:2;pointer-events:none}
+#title-fan .pcard{position:absolute;width:112px;height:156px;box-shadow:0 18px 34px #000c}
 #title-fan .pcard:nth-child(1){left:0;top:34px;transform:rotate(-13deg)}
 #title-fan .pcard:nth-child(2){left:58px;top:8px;transform:rotate(-4deg)}
 #title-fan .pcard:nth-child(3){left:116px;top:8px;transform:rotate(5deg)}
-#title-fan .pcard:nth-child(4){left:174px;top:36px;transform:rotate(14deg)}
+#title-fan .pcard:nth-child(4){left:168px;top:32px;transform:rotate(14deg)}
 .diff-row{display:flex;gap:10px;align-items:center;margin-top:11px}
 .diff-row .lbl{letter-spacing:.18em;font-size:13px;font-weight:900;color:#ffd35c}
 .diff-btn{background:#1d0f42cc;color:#ffe9b0;border:2px solid #ffb52e77;border-radius:999px;padding:6px 18px;font-size:16px;font-weight:900}
@@ -193,11 +194,11 @@ button{font-family:inherit;cursor:pointer}
 .stall.dragover{border-color:#ffd35c;box-shadow:0 0 0 4px #ffb52e99,0 14px 28px #000a}
 .hand-slot[draggable=true]{cursor:grab}
 .hand-slot.dragging{opacity:.45}
-#boon-screen{z-index:45;background:linear-gradient(#160b3d,#2a1458 40%,#5b2050 75%,#3a1c10);padding-top:84px}
-.boon-row{display:flex;gap:18px;margin-top:20px}
-.boon-card{width:262px;background:linear-gradient(165deg,#fffaf0,#ffe9c4);color:var(--ink);border:3px solid #7c2d12;border-radius:18px;padding:20px 18px 16px;text-align:center;cursor:pointer;box-shadow:0 16px 34px #000b;transition:transform .15s,box-shadow .15s;font-family:inherit}
+#boon-screen{z-index:45;background:linear-gradient(#160b3de6,#2a1458dd 40%,#5b2050d9 75%,#3a1c10e8);padding-top:56px;backdrop-filter:blur(3px)}
+.boon-row{display:flex;gap:18px;margin-top:16px}
+.boon-card{width:262px;min-height:252px;position:relative;overflow:hidden;background:linear-gradient(165deg,#fffaf0,#ffe9c4);color:var(--ink);border:3px solid #7c2d12;border-radius:18px;padding:20px 18px 16px;text-align:center;cursor:pointer;box-shadow:0 16px 34px #000b;transition:transform .15s,box-shadow .15s;font-family:inherit}
 .boon-card:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 0 0 4px #ffd35c,0 24px 40px #000c}
-.boon-card .ic{font-size:52px;line-height:1.1}
+.boon-card .ic{line-height:1}.boon-card .ic svg{width:76px;height:76px}
 .boon-card .nm{font-size:23px;font-weight:900;color:#7c2d12;margin:8px 0 6px;line-height:1.15}
 .boon-card .ds{font-size:16.5px;line-height:1.45;color:#4a2c10}
 #boon-owned{margin-top:16px;font-size:16px;color:#ffe9b0;font-style:italic;text-shadow:0 2px 8px #000}
@@ -205,23 +206,39 @@ button{font-family:inherit;cursor:pointer}
 .howto .card{border:3px solid #ffb52e;box-shadow:0 24px 60px #000,inset 0 0 0 2px #7c2d1244}
 .pcard.signature{border-color:#ffb52e;box-shadow:0 0 0 3px #ffb52e88,0 12px 24px #000c}
 .pcard .sig-tag{position:absolute;left:50%;transform:translateX(-50%) rotate(-2deg);top:-11px;background:linear-gradient(#ffd35c,#f59e0b);color:#3a1c05;font-size:8.5px;font-weight:900;letter-spacing:.1em;padding:1px 7px;border-radius:999px;border:2px solid #7c2d12;z-index:3;white-space:nowrap}
-.boon-card{border-top:14px solid #d92c1c}
-#draft-screen{z-index:45;background:linear-gradient(#160b3d,#2a1458 40%,#5b2050 75%,#3a1c10);padding-top:70px}
-.draft-row{display:flex;gap:26px;margin-top:22px}
+.boon-card:before{content:"";position:absolute;left:0;right:0;top:0;height:16px;background:repeating-linear-gradient(90deg,#d92c1c 0 26px,#fff3d6 26px 52px);box-shadow:0 3px 8px #0006}
+#draft-screen{z-index:45;background:linear-gradient(#160b3de6,#2a1458dd 40%,#5b2050d9 75%,#3a1c10e8);padding-top:48px;backdrop-filter:blur(3px)}
+.draft-row{display:flex;gap:26px;margin-top:18px}
 .draft-card{background:none;border:none;padding:0;cursor:pointer;transition:transform .15s;font-family:inherit}
 .draft-card:hover{transform:translateY(-10px) rotate(-1deg)}
 .draft-card .pcard{width:168px;height:232px}
 .draft-card .pcard .art{height:104px}
 .draft-card .pcard .nm{font-size:17px}
 .draft-card .pcard .ab{font-size:14px}
-#codex-grid{grid-template-columns:repeat(9,1fr)}
-#codex-grid .pcard{width:100px;height:122px}
-#codex-grid .pcard .art{height:32px}
-#codex-grid .pcard .nm{font-size:11px;min-height:24px}
-#codex-grid .pcard .ab{font-size:10.5px}
-#codex-grid .pcard .suit{font-size:7.8px}
+#codex .card{width:1140px;padding:16px 26px}
+#codex-grid{grid-template-columns:repeat(11,1fr);gap:9px;margin-top:12px}
+#codex-grid .pcard{width:88px;height:110px;padding:5px 6px;border-width:2.5px}
+#codex-grid .pcard .art{height:30px}
+#codex-grid .pcard .nm{font-size:10.5px;min-height:23px;margin-top:3px}
+#codex-grid .pcard .ab{font-size:9px;padding-right:0;line-height:1.12}
+#codex-grid .pcard .suit{font-size:7.4px}
+#codex-grid .pcard .stamp,#codex-grid .pcard .shadowbar{display:none}
+#codex-grid .pcard .cost{width:24px;height:24px;font-size:13px;left:-6px;top:-6px;border-width:2.5px}
+#codex-grid .pcard .pow{width:25px;height:25px;font-size:13px;right:-6px;top:-6px;border-width:2.5px}
+#codex-grid .pcard[data-suit="lantern"]{border-top:7px solid #f59e0b}
+#codex-grid .pcard[data-suit="drum"]{border-top:7px solid #e64533}
+#codex-grid .pcard[data-suit="mask"]{border-top:7px solid #159a8c}
+#codex-grid .pcard[data-suit="kite"]{border-top:7px solid #7c4dff}
 .top-btn{background:#1d0f42cc;color:#ffe9b0;border:2px solid #ffb52e77;border-radius:999px;padding:4px 13px;font-size:14.5px;font-weight:900}
 @keyframes shake{20%{transform:translateX(-7px)}45%{transform:translateX(6px)}70%{transform:translateX(-4px)}}
+.tell-ic{display:inline-flex;vertical-align:-4px;width:30px;height:20px;margin-right:5px;align-items:center;justify-content:center}
+.stamp-ic{border:2px dashed #b91c1c;border-radius:50%;color:#b91c1c;font-size:7px;font-weight:900;transform:rotate(18deg);width:24px;height:24px}
+.shadow-ic{background:#2b1608;height:6px;border-radius:3px;transform:skewX(-34deg);box-shadow:-5px 4px 0 #2b160855}
+.stripe-ic{background:repeating-linear-gradient(115deg,#ff00a8 0 5px,#ffe9b0 5px 10px,#00c2d8 10px 15px,#ffe9b0 15px 20px);border-radius:4px;border:1.5px solid #7c2d12}
+.spell-ic{font-style:italic;color:#b91c1c;font-size:16px;font-weight:900;text-decoration:line-through wavy #b91c1c 1.5px}
+.owel-strip{display:flex;gap:14px;align-items:center;margin-top:22px;max-width:760px}
+.owel-strip .owel-frame{width:76px;height:76px;border-width:4px;flex:none}
+.owel-strip .speech{font-size:15.5px;padding:10px 16px}
 </style></head>
 <body><div id="stage">
 <div class="moon"></div><svg id="wheel" viewBox="0 0 200 200"></svg>
@@ -317,7 +334,7 @@ button{font-family:inherit;cursor:pointer}
       <div class="owel-frame" style="width:118px;height:118px;flex:none"><img src="assets/owel.jpg" alt="Owel the owl"></div>
       <div class="speech" id="end-speech"></div>
     </div>
-    <div class="end-stats" id="end-stats"></div>
+    <div class="end-stats" id="end-stats"></div><div id="end-extra"></div>
     <div class="end-dealers" id="end-dealers"></div>
   </div>
   <div class="title-btns"><button class="btn" id="again-btn" style="font-size:22px;padding:13px 34px">↻ Play again</button></div>
@@ -329,6 +346,8 @@ button{font-family:inherit;cursor:pointer}
   <div class="sub" id="boon-sub"></div></div>
   <div class="boon-row" id="boon-row"></div>
   <div id="boon-owned"></div>
+  <div class="owel-strip"><div class="owel-frame"><img src="assets/owel.jpg" alt="Owel the owl"></div>
+  <div class="speech">“Choose well, guest — a boon rides with you <b>for the rest of the market</b>. The next dealer is already shuffling…”</div></div>
 </div>
 
 <div class="screen" id="draft-screen" style="display:none">
@@ -336,7 +355,9 @@ button{font-family:inherit;cursor:pointer}
   <h1 style="font-size:48px">Draft a Card for <span class="accent">Your Deck</span></h1>
   <div class="sub" id="draft-sub"></div></div>
   <div class="draft-row" id="draft-row"></div>
-  <div id="boon-owned2" style="margin-top:16px;font-size:16px;color:#ffe9b0;font-style:italic;text-shadow:0 2px 8px #000"></div>
+  <div id="boon-owned2" style="margin-top:14px;font-size:16px;color:#ffe9b0;font-style:italic;text-shadow:0 2px 8px #000"></div>
+  <div class="owel-strip"><div class="owel-frame"><img src="assets/owel.jpg" alt="Owel the owl"></div>
+  <div class="speech">“Fresh from the stallholders' crate, guest — <b>genuine, every one</b>. I checked the stamps myself.”</div></div>
 </div>
 
 <div class="howto" id="howto"><div class="card">
@@ -344,18 +365,19 @@ button{font-family:inherit;cursor:pointer}
   <ul>
     <li><b>Five dealers</b> guard the night market, weakest first. Beat each one's life total to reach the next stall; your life carries over (+10 healed between dealers).</li>
     <li>Each round the dealer <b>announces their intent</b>: their cards are played face-up on the three stalls before you move. You get <b>4 coins</b> a round.</li>
-    <li>Click a card in your hand, then click a stall to play it there — or <b>drag and drop</b> it onto a stall (keys 1–5, then Q/W/E). Changed your mind? <b>Undo</b> (U) takes the last card back before you end the turn. Card cost is the gold coin, power is the red badge. Your hand refills to five cards each round.</li>
+    <li>Click a card in your hand, then click a stall to play it there — or <b>drag and drop</b> it onto a stall (keys 1–7, then Q/W/E). Changed your mind? <b>Undo</b> (U) takes the last card back before you end the turn. Card cost is the gold coin, power is the red badge. Your hand refills to five cards each round.</li>
     <li><b>Counter suits</b> gain +2 power: Lantern beats Mask, Mask beats Kite, Kite beats Drum, Drum beats Lantern. Two cards of one suit in a round combo for +1 each.</li>
-    <li>Some dealer cards are <b>forged</b>. Click one to inspect it under Owel's magnifier. Spot a crooked stamp, a wrong shadow, a garish stripe or a misspelt suit? <b>Call “FAKE!”</b> (1 coin): right, and the card burns and the dealer loses 3 life; wrong, and you lose 2.</li>
+    <li>Some dealer cards are <b>forged</b>. Click one to inspect it under Owel's magnifier. Spot a crooked stamp, a wrong shadow, a garish stripe or a misspelt suit? <b>Call “FAKE!”</b> (1 coin): right, and the card burns and the dealer loses 4 life; wrong, and you lose 2.</li>
     <li>Owel lends <b>one hint per dealer</b> (H) — it names the stall and the tell to check. Each dealer also has a <b>signature suit</b> that strikes at +1 power, announced with their intent.</li>
-    <li>Press <b>End turn</b>: at each stall the higher total wins and deals the difference as damage. The ★ featured stall grants +1 power.</li>
+    <li>Press <b>End turn</b>: at each stall the higher total wins and deals the difference as damage. Every card on the ★ featured stall gains +1 power.</li>
+    <li>Combat abilities work for <b>whoever plays the card</b> — a dealer's Stun really stuns your stall, their Veil really blunts your win. Economy tricks (draw, coins, hints, healing, shields) are yours alone. The codex lists all <b>44 artifacts</b>, eleven per suit.</li>
     <li>Beat a dealer and you <b>draft 1 of 3 cards</b> into your deck, then choose a <b>boon</b> — extra coins, extra hints, a stronger magnifier. Both stack for the rest of the market. Each dealer brings their own <b>deck</b> and one <b>signature card</b> no guest may own, announced with their intent — and yes, even a signature can be forged.</li>
   </ul>
   <button class="btn" id="how-close" style="margin-top:14px">Got it</button>
 </div></div>
 <div class="howto" id="codex"><div class="card">
-  <h2>The artifact codex — 36 cards, 4 suits</h2>
-  <p style="font-size:17px">Every artifact in your deck. Cost is the gold coin, power the red badge. Counter suits gain +2; two of a suit in one round combo +1 each.</p>
+  <h2>The artifact codex — 44 cards, 4 suits</h2>
+  <p style="font-size:16px">Eleven artifacts in every suit, cheapest first. Cost is the gold coin, power the red badge. Counter suits gain +2; two of a suit in one round combo +1 each. Combat abilities work for whoever plays the card — dealer included.</p>
   <div id="codex-grid"></div>
   <button class="btn" id="codex-close" style="margin-top:16px">Close the codex</button>
 </div></div>
@@ -393,41 +415,45 @@ const SUITS={
  kite:{name:"KITE",misspell:"K1TE",beats:"drum",icon:'<svg viewBox="0 0 64 64"><path d="M32 4 L52 26 L32 48 L12 26Z" fill="#7c4dff" stroke="#3b1470" stroke-width="3"/><path d="M32 4 L32 48 M12 26 L52 26" stroke="#e6dcff" stroke-width="2.4"/><path d="M32 48 Q26 56 34 60" fill="none" stroke="#3b1470" stroke-width="2.6"/><path d="M29 53 l-6 3 M33 57 l6 3" stroke="#e64533" stroke-width="3" stroke-linecap="round"/></svg>'}
 };
 const POOL=[
- ["Paper Lantern","lantern",1,2,"Glow: +1 ★ stall."], ["Firefly Jar","lantern",1,3,"Spark: draw on win."], ["Moon Festival Lamp","lantern",2,4,"Heal 1."],
+ ["Paper Lantern","lantern",1,2,"Glow: +1 extra on ★ stall."], ["Firefly Jar","lantern",1,3,"Spark: draw on win."], ["Moon Festival Lamp","lantern",2,4,"Heal 1."],
  ["Dragon Lantern","lantern",3,6,"Pierce: +1 on win."],
  ["Street Drum","drum",1,2,"Echo: +1 w/ Drum."], ["Dangdut Beat","drum",2,4,"Encore: +1 coin."], ["Thunder Kendang","drum",3,6,"Stun: foe −1 here."],
  ["Busker's Rattle","drum",1,3,"Draw a card."],
  ["Wayang Mask","mask",1,3,"Peek: free hint."], ["Barong Visage","mask",2,4,"Shield 2 this round."],
- ["Moonlit Disguise","mask",2,5,"Veil: half loss."], ["Queen's Painted Mask","mask",3,6,"Royal: +1 / fake caught."],
+ ["Moonlit Disguise","mask",2,5,"Veil: half loss."], ["Queen's Painted Mask","mask",3,6,"Royal: +1/catch, max +2."],
  ["Paper Kite","kite",1,2,"Gust: +1 vs Drum."], ["Swallow Kite","kite",2,4,"Gain 1 coin."],
  ["Storm Dragon Kite","kite",3,6,"Tempest: +2 post-call."], ["Tailwind Charm","kite",1,3,"Heal 1."],
  ["Star Lantern","lantern",1,2,"Peek: free hint."], ["Pagoda Lamp","lantern",2,5,"Shield 1 this round."],
  ["Gamelan Gong","drum",2,5,"Stun: foe −1 here."], ["Rain Stick","drum",1,2,"Fervor: +1 if behind."],
  ["Peacock Mask","mask",2,4,"Heal 1."], ["Shadow Puppet","mask",3,5,"Veil: half loss."],
- ["Butterfly Kite","kite",1,3,"Gust: +1 vs Drum."], ["Royal Garuda Kite","kite",3,5,"Royal: +1 / fake caught."],
+ ["Butterfly Kite","kite",1,3,"Gust: +1 vs Drum."], ["Royal Garuda Kite","kite",3,5,"Royal: +1/catch, max +2."],
  ["Lotus Lantern","lantern",1,3,"Heal 1."], ["Eclipse Lamp","lantern",2,5,"Pierce: +1 on win."],
- ["Thousand-Light Arch","lantern",3,7,"Glow: +1 ★ stall."],
+ ["Thousand-Light Arch","lantern",3,7,"Glow: +1 extra on ★ stall."],
  ["Bamboo Angklung","drum",1,3,"Echo: +1 w/ Drum."], ["Pocket Tambourine","drum",2,4,"Encore: +1 coin."],
  ["War Drum of Dawn","drum",3,7,"Stun: foe −1 here."],
  ["Moon Rabbit Mask","mask",1,3,"Peek: free hint."], ["Tiger Dance Mask","mask",3,6,"Shield 2 this round."],
  ["Gilded Demon Mask","mask",3,7,"Veil: half loss."],
  ["Dawn Glider Kite","kite",1,3,"Draw a card."], ["Ribbon Serpent Kite","kite",2,5,"Gust: +1 vs Drum."],
- ["Phoenix Kite","kite",3,7,"Tempest: +2 post-call."]
+ ["Phoenix Kite","kite",3,7,"Tempest: +2 post-call."],
+ ["Sky Lantern","lantern",2,4,"Spark: draw 2 on win."], ["Coconut Oil Lamp","lantern",1,2,"Shield 1 · Heal 1."],
+ ["Kentongan Alarm","drum",2,4,"Alarm: foe −2 here."], ["Gong Ageng","drum",3,6,"Resound: +1 per Drum you play."],
+ ["Topeng Cirebon","mask",2,4,"Mimic: +2 vs a Mask."], ["Ondel-Ondel Mask","mask",2,4,"Tower: Shield 3 this round."],
+ ["Layangan Lampu","kite",3,6,"Beacon: +1 per Lantern you play."], ["Sawangan Kite","kite",1,3,"Draw a card · Encore: +1 coin."]
 ].map(([nm,suit,cost,pow,ab])=>({nm,suit,cost,pow,ab,slug:nm.toLowerCase().replace(/'/g,"").replace(/[^a-z]+/g,"-").replace(/^-|-$/g,"")}));
 const RIVALS=[
- {name:"Sari the Lantern Keeper",role:"Dealer I · her paper lamps never lie — mostly",hp:12,suits:["lantern","lantern","mask"],fake:.3,sig:"lantern",deckNote:"a lantern-heavy deck of cheap tricks",maxCost:2,
+ {name:"Sari the Lantern Keeper",role:"Dealer I · her paper lamps never lie — mostly",hp:13,suits:["lantern","lantern","mask"],fake:.3,sig:"lantern",deckNote:"a lantern-heavy deck of cheap tricks",maxCost:2,
   face:'<img src="assets/dealer-1-sari.jpg" alt="Sari the Lantern Keeper">',
   taunt:"“Pick a lamp, dear. Mind the stamps.”",win:"Sari bows and lights your way deeper into the market."},
- {name:"Bimo the Drum Busker",role:"Dealer II · every beat hides a bluff",hp:14,suits:["drum","drum","kite"],fake:.35,sig:"drum",deckNote:"a drum-heavy busker deck, all rhythm and bluff",maxCost:3,
+ {name:"Bimo the Drum Busker",role:"Dealer II · every beat hides a bluff",hp:15,suits:["drum","drum","kite"],fake:.35,sig:"drum",deckNote:"a drum-heavy busker deck, all rhythm and bluff",maxCost:3,
   face:'<img src="assets/dealer-2-bimo.jpg" alt="Bimo the Drum Busker">',
   taunt:"“Hear that rhythm? One drum is hollow, friend.”",win:"Bimo laughs, tosses you his drumsticks, and steps aside."},
- {name:"Ratna the Mask Painter",role:"Dealer III · a hundred faces, one honest",hp:16,suits:["mask","mask","lantern"],fake:.4,sig:"mask",deckNote:"a mask-heavy painter deck of veils and shields",maxCost:3,
+ {name:"Ratna the Mask Painter",role:"Dealer III · a hundred faces, one honest",hp:17,suits:["mask","mask","lantern"],fake:.4,sig:"mask",deckNote:"a mask-heavy painter deck of veils and shields",maxCost:3,
   face:'<img src="assets/dealer-3-ratna.jpg" alt="Ratna the Mask Painter">',
   taunt:"“Admire my masks. One of them winks wrong.”",win:"Ratna removes her mask — smiling, and beaten fairly."},
- {name:"Darto the Kite Mechanic",role:"Dealer IV · his kites fly on counterfeit wind",hp:18,suits:["kite","kite","drum"],fake:.45,sig:"kite",deckNote:"a kite-heavy mechanic deck, gusts and tailwinds",maxCost:3,
+ {name:"Darto the Kite Mechanic",role:"Dealer IV · his kites fly on counterfeit wind",hp:19,suits:["kite","kite","drum"],fake:.45,sig:"kite",deckNote:"a kite-heavy mechanic deck, gusts and tailwinds",maxCost:3,
   face:'<img src="assets/dealer-4-darto.jpg" alt="Darto the Kite Mechanic">',
   taunt:"“Mind the tails, kid. Paper remembers a liar.”",win:"Darto's finest kite folds itself into a white flag."},
- {name:"Madame Lintang",role:"Dealer V · the Forged-Deck Queen herself",hp:20,suits:["lantern","drum","mask","kite"],fake:.5,sig:"kite",deckNote:"the full forged deck — every suit, her finest pieces",maxCost:3,minPow:3,
+ {name:"Madame Lintang",role:"Dealer V · the Forged-Deck Queen herself",hp:21,suits:["lantern","drum","mask","kite"],fake:.5,sig:"kite",deckNote:"the full forged deck — every suit, her finest pieces",maxCost:3,minPow:3,
   face:'<img src="assets/dealer-5-lintang.jpg" alt="Madame Lintang">',
   taunt:"“So. The little owl found my market. Shuffle, darling.”",win:"Madame Lintang's forged deck burns like paper lanterns at dawn."}
 ];
@@ -451,15 +477,27 @@ function foePower(l){const foe=G.intent[l];if(!foe||foe.burned)return 0;
  if(foe.sig==="sari"&&l===G.featured)v+=1;
  if(foe.sig==="darto"&&G.lanes[l].some(c=>c.suit==="drum"))v+=1;
  if(foe.sig==="lintang")v+=G.intent.filter(c=>c&&c!==foe&&c.forged&&!c.burned).length;
- if(G.lanes[l].some(c=>/Stun/.test(c.ab)))v-=1;return Math.max(0,v)}
+ const live=G.intent.filter(c=>c&&!c.burned);
+ if(/Glow/.test(foe.ab)&&l===G.featured)v+=1;
+ if(/Echo/.test(foe.ab)&&live.filter(c=>c.suit==="drum").length>=2)v+=1;
+ if(/Gust/.test(foe.ab)&&G.lanes[l].some(c=>c.suit==="drum"))v+=1;
+ if(/Fervor/.test(foe.ab)&&G.rivalHp<G.playerHp)v+=1;
+ if(/Tempest/.test(foe.ab)&&G.calledRound)v+=2;
+ if(/Royal/.test(foe.ab))v+=Math.min(G.caughtDuel||0,2);
+ if(/Mimic/.test(foe.ab)&&G.lanes[l].some(c=>c.suit==="mask"))v+=2;
+ if(/Beacon/.test(foe.ab))v+=Math.min(live.filter(c=>c.suit==="lantern").length,3);
+ if(/Resound/.test(foe.ab))v+=Math.min(live.filter(c=>c.suit==="drum").length,3);
+ v-=G.lanes[l].filter(c=>/Stun/.test(c.ab)).length;
+ v-=2*G.lanes[l].filter(c=>/Alarm/.test(c.ab)).length;
+ return Math.max(0,v)}
 function newDeck(){const d=[];for(let k=0;k<2;k++)for(const c of POOL)d.push({...c});return shuffle(d)}
 const BOONS=[
- {id:"purse",ic:"👛",nm:"Bottomless Coin Purse",ds:"+1 coin every round, for the rest of the market.",apply(){G.boonCoins=(G.boonCoins||0)+1}},
- {id:"feather",ic:"🪶",nm:"Owel's Spare Feather",ds:"+1 Owel hint against every dealer from now on.",apply(){G.boonHints=(G.boonHints||0)+1}},
- {id:"satay",ic:"🍢",nm:"Midnight Satay Skewer",ds:"Heal 6 life now and raise your maximum life by 2.",apply(){G.playerMax+=2;G.playerHp=Math.min(G.playerMax,G.playerHp+6)}},
- {id:"stamp",ic:"🔥",nm:"Golden Magnifier",ds:"Calling a true fake now burns the dealer for 4 life instead of 3.",apply(){G.boonFakeDmg=(G.boonFakeDmg||3)+1}},
- {id:"string",ic:"🪁",nm:"Lucky Kite String",ds:"Draw 1 extra card at the start of every round.",apply(){G.boonDraw=(G.boonDraw||0)+1}},
- {id:"charm",ic:"🧿",nm:"Stallholder's Charm",ds:"Begin every round with shield 1.",apply(){G.boonShield=(G.boonShield||0)+1}}
+ {id:"purse",ic:'<svg viewBox="0 0 64 64"><path d="M22 14h20l-3 8c9 4 13 11 13 20a20 15 0 0 1-40 0c0-9 4-16 13-20z" fill="#b45309" stroke="#7c2d12" stroke-width="3"/><rect x="20" y="8" width="24" height="9" rx="4" fill="#ffb52e" stroke="#7c2d12" stroke-width="3"/><circle cx="32" cy="40" r="8" fill="#ffd35c" stroke="#7c2d12" stroke-width="3"/><path d="M32 35v10M28 38h8" stroke="#7c2d12" stroke-width="2.6"/></svg>',nm:"Bottomless Coin Purse",ds:"+1 coin every round, for the rest of the market.",apply(){G.boonCoins=(G.boonCoins||0)+1}},
+ {id:"feather",ic:'<svg viewBox="0 0 64 64"><path d="M50 6C32 10 16 26 12 50l-3 8 8-3C41 51 52 34 50 6z" fill="#f59e0b" stroke="#7c2d12" stroke-width="3"/><path d="M46 12C36 24 24 38 14 52" fill="none" stroke="#7c2d12" stroke-width="3"/><path d="M38 20l8 2M30 30l9 1M22 40l9 0" stroke="#fff3d6" stroke-width="2.6"/></svg>',nm:"Owel's Spare Feather",ds:"+1 Owel hint against every dealer from now on.",apply(){G.boonHints=(G.boonHints||0)+1}},
+ {id:"satay",ic:'<svg viewBox="0 0 64 64"><line x1="14" y1="58" x2="46" y2="10" stroke="#8a5a2b" stroke-width="4" stroke-linecap="round"/><line x1="26" y1="58" x2="56" y2="16" stroke="#8a5a2b" stroke-width="4" stroke-linecap="round"/><g fill="#c2410c" stroke="#7c2d12" stroke-width="2.6"><rect x="30" y="26" width="15" height="11" rx="4" transform="rotate(-38 37 31)"/><rect x="38" y="14" width="15" height="11" rx="4" transform="rotate(-38 45 19)"/><rect x="40" y="30" width="15" height="11" rx="4" transform="rotate(-38 47 35)"/></g><path d="M18 50q6-6 12 0" fill="none" stroke="#159a8c" stroke-width="3.4"/></svg>',nm:"Midnight Satay Skewer",ds:"Heal 6 life now and raise your maximum life by 2.",apply(){G.playerMax+=2;G.playerHp=Math.min(G.playerMax,G.playerHp+6)}},
+ {id:"stamp",ic:'<svg viewBox="0 0 64 64"><circle cx="27" cy="27" r="17" fill="#ffe9b0" stroke="#b45309" stroke-width="5"/><circle cx="27" cy="27" r="9" fill="none" stroke="#e64533" stroke-width="3" stroke-dasharray="4 3"/><line x1="40" y1="40" x2="56" y2="56" stroke="#7c2d12" stroke-width="8" stroke-linecap="round"/><path d="M27 14l2.4 5 5.6.7-4 3.9 1 5.5-5-2.7-5 2.7 1-5.5-4-3.9 5.6-.7z" fill="#ffb52e"/></svg>',nm:"Golden Magnifier",ds:"Calling a true fake now burns the dealer for 5 life instead of 4.",apply(){G.boonFakeDmg=(G.boonFakeDmg||4)+1}},
+ {id:"string",ic:'<svg viewBox="0 0 64 64"><path d="M32 4l18 20-18 22L14 24z" fill="#7c4dff" stroke="#3b1470" stroke-width="3"/><path d="M32 4v42M14 24h36" stroke="#e6dcff" stroke-width="2.6"/><path d="M32 46q-6 8 3 12" fill="none" stroke="#3b1470" stroke-width="2.8"/><path d="M29 51l-7 3M34 56l7 3" stroke="#e64533" stroke-width="3.2" stroke-linecap="round"/></svg>',nm:"Lucky Kite String",ds:"Draw 1 extra card at the start of every round.",apply(){G.boonDraw=(G.boonDraw||0)+1}},
+ {id:"charm",ic:'<svg viewBox="0 0 64 64"><circle cx="32" cy="34" r="22" fill="#159a8c" stroke="#083f3a" stroke-width="3"/><circle cx="32" cy="34" r="13" fill="#fff3d6"/><circle cx="32" cy="34" r="6.5" fill="#2a1458"/><circle cx="34.5" cy="31.5" r="2" fill="#fff"/><path d="M32 4v8M24 8l4 6M40 8l-4 6" stroke="#ffb52e" stroke-width="3.4" stroke-linecap="round"/></svg>',nm:"Stallholder's Charm",ds:"Begin every round with shield 1.",apply(){G.boonShield=(G.boonShield||0)+1}}
 ];
 function offerDraft(beatenDealer){
  const choices=shuffle(POOL.filter(c=>c.cost>=2)).slice(0,3);
@@ -482,7 +520,7 @@ function offerBoons(beatenDealer){
  if(!choices.length)return false;
  G.busy=true;
  $("boon-sub").textContent="One more gift before the next stall — choose a boon.";
- $("boon-owned").textContent=G.boons.length?"Boons already yours: "+G.boons.map(b=>b.ic+" "+b.nm).join(" · "):"";
+ $("boon-owned").textContent=G.boons.length?"Boons already yours: "+G.boons.map(b=>b.nm).join(" · "):"";
  $("boon-row").innerHTML=choices.map((b,i)=>
   `<button class="boon-card" data-i="${i}"><div class="ic">${b.ic}</div><div class="nm">${b.nm}</div><div class="ds">${b.ds}</div></button>`).join("");
  $("boon-screen").style.display="flex";
@@ -541,7 +579,7 @@ function cardHTML(c,cls){
  const suit=SUITS[c.suit];
  const suitName=(c.forged&&c.tell==="spell")?suit.misspell:suit.name;
  const forge=c.forged?` forge-${c.tell}`:"";
- return `<div class="pcard ${cls||""}${forge}${c.burned?" burned":""}${c.sig?" signature":""}" data-suit="${c.suit}">${c.sig?'<div class="sig-tag">★ SIGNATURE</div>':""}
+ return `<div class="pcard ${cls||""}${forge}${c.burned?" burned":""}${c.sig?" signature":""}" data-suit="${c.suit}" title="${c.nm} — ${c.ab||""}">${c.sig?'<div class="sig-tag">★ SIGNATURE</div>':""}
   <div class="cost">${c.cost}</div><div class="pow">${c.pow}</div>
   <div class="art art-${c.suit}"><img src="assets/art-${c.slug}.jpg" alt="${c.nm}"></div>
   <div class="nm">${c.nm}</div>
@@ -564,9 +602,15 @@ function laneTotals(){
    if(/Gust/.test(c.ab)&&foe&&!foe.burned&&foe.suit==="drum")v+=1;
    if(/Tempest/.test(c.ab)&&G.calledRound)v+=2;
    if(/Fervor/.test(c.ab)&&G.playerHp<G.rivalHp)v+=1;
+   if(/Mimic/.test(c.ab)&&foe&&!foe.burned&&foe.suit==="mask")v+=2;
+   if(/Beacon/.test(c.ab))v+=Math.min(suitCount.lantern||0,3);
+   if(/Resound/.test(c.ab))v+=Math.min(suitCount.drum||0,3);
    total+=v;parts.push(notes.join(", "))}
   const foe=G.intent[l];
   if(foe&&!foe.burned&&foe.sig==="bimo"&&total>0)total-=1;
+  if(foe&&!foe.burned&&/Stun/.test(foe.ab))total-=1;
+  if(foe&&!foe.burned&&/Alarm/.test(foe.ab))total-=2;
+  total=Math.max(0,total);
   return {total,parts};
  });
 }
@@ -593,8 +637,7 @@ function render(){
    :`<div class="empty-slot">your card<br>goes here</div>`;
   const foePow=foePower(l);
   return `<div class="stall ${l===G.featured?"featured":""}" data-lane="${l}">
-   <div class="awning ${s.cls}"><span>${s.name}</span></div>
-   ${l===G.featured?'<div class="feat">★ featured +1</div>':""}
+   <div class="awning ${s.cls}"><span>${s.name}${l===G.featured?" ★ +1 each":""}</span></div>
    <div class="lane">
      <div class="side-col"><div class="lane-label">DEALER ${foePow}</div>${foeHTML}</div>
      <div class="vs-col">vs</div>
@@ -627,10 +670,10 @@ function render(){
             :`<span class="fake-note">Owel is watching every stamp…</span>`)+
   (G.intent.some(c=>c&&c.sig&&!c.burned)
    ?`<br><span class="fake-note" style="font-size:14.5px">★ ${SIGNATURES[G.rival].nm} is on the table!</span>`
-   :`<br><span style="font-size:14px;color:#8a6a45">Signature suit: ${SUITS[r.sig].name.toLowerCase()} +1. Deck: ${r.deckNote}.</span>`);
+   :`<br><span style="font-size:13px;color:#8a6a45">Sig. suit: ${SUITS[r.sig].name.toLowerCase()} +1 · ${r.deckNote}.</span>`);
  $("end-btn").disabled=G.busy||G.over;
  const bp=$("boon-pill");
- if(G.boons.length){bp.style.display="";bp.textContent=G.boons.map(b=>b.ic).join(" ")+" "+G.boons.length+" boon"+(G.boons.length>1?"s":"")}
+ if(G.boons.length){bp.style.display="";bp.textContent="✦ "+G.boons.length+" boon"+(G.boons.length>1?"s":"");bp.title=G.boons.map(b=>b.nm).join(", ")}
  else bp.style.display="none";
  $("undo-btn").disabled=G.busy||G.over||!G.undoStack.length;
 }
@@ -641,10 +684,10 @@ function renderInspect(){
   if(c&&c.burned){$("inspect-body").innerHTML='<p style="font-size:30px;font-weight:900;color:#b91c1c">BURNED</p>';
    $("inspect-note").textContent="That forgery is ash now. The dealer is furious."}
   else{$("inspect-body").innerHTML=`<div class="tell-grid">
-    <div class="tell-cell"><b>◐ Crooked stamp</b>The round REAL stamp sits tilted and dashed.</div>
-    <div class="tell-cell"><b>◑ Wrong shadow</b>The card's shadow falls the wrong way.</div>
-    <div class="tell-cell"><b>▦ Garish stripe</b>The artwork's colours are off-hue and striped.</div>
-    <div class="tell-cell"><b>✎ Misspelt suit</b>LANTREN, DRUN, MASX or K1TE gives it away.</div></div>`;
+    <div class="tell-cell"><b><span class="tell-ic stamp-ic">REAL</span> Crooked stamp</b>The round REAL stamp sits tilted and dashed.</div>
+    <div class="tell-cell"><b><span class="tell-ic shadow-ic"></span> Wrong shadow</b>The card's shadow falls the wrong way.</div>
+    <div class="tell-cell"><b><span class="tell-ic stripe-ic"></span> Garish stripe</b>The artwork's colours are off-hue and striped.</div>
+    <div class="tell-cell"><b><span class="tell-ic spell-ic">Aa</span> Misspelt suit</b>LANTREN, DRUN, MASX or K1TE gives it away.</div></div>`;
    $("inspect-note").textContent="Click a dealer's face-up card to lean in close under the magnifier."}
   btn.disabled=true;btn.textContent="Call “FAKE!” — 1 coin";return}
  $("inspect-body").innerHTML=cardHTML(c,"");
@@ -685,8 +728,8 @@ function inspect(l){if(G.busy||G.over)return;G.inspected=l;beep(880,.05);
  render()}
 function callFake(){const c=G.intent[G.inspected];
  if(!c||c.burned||c.called||G.coins<1||G.busy||G.over)return;
- G.coins-=1;G.called++;G.calledRound=true;
- if(c.forged){c.burned=true;G.caught++;G.caughtDuel=(G.caughtDuel||0)+1;const dmg=G.boonFakeDmg||3;G.rivalHp-=dmg;beep(180,.25);beep(120,.3);
+ G.undoStack=[];G.coins-=1;G.called++;G.calledRound=true;
+ if(c.forged){c.burned=true;G.caught++;G.caughtDuel=(G.caughtDuel||0)+1;const dmg=G.boonFakeDmg||4;G.rivalHp-=dmg;beep(180,.25);beep(120,.3);
   floaty(`FAKE! −${dmg} ♥`,"#ff6b57",430+G.inspected*300,250);
   say(`<b>Caught it!</b> Look — ${TELL_TEXT[c.tell]}. The forgery burns and the dealer loses ${dmg} life!`);
   log("Forgery exposed! The crowd gasps, then applauds.");
@@ -698,7 +741,7 @@ function callFake(){const c=G.intent[G.inspected];
  }
  render();checkEnd();
 }
-function hint(){if(!G||G.over)return;
+function hint(){if(!G||G.over||G.busy)return;G.undoStack=[];
  if(!G.freeHint){if(G.hints<1){say("My magnifier is fogged, guest — <b>no hints left</b> for this dealer. Trust your own eyes!");render();return}
   G.hints--}else G.freeHint=false;
  const lanes=G.intent.map((c,l)=>({c,l})).filter(x=>x.c&&!x.c.burned&&!x.c.called);
@@ -713,9 +756,13 @@ function endTurn(){if(G.busy||G.over)return;G.busy=true;render();
  let sparkDraws=0;
  G.lanes.forEach((cards,l)=>{const foe=G.intent[l];const foePow=foePower(l);
   const mine=totals[l].total;
-  if(mine>foePow){let d=mine-foePow;if(cards.some(c=>/Pierce/.test(c.ab)))d+=1;if(foe&&foe.sig==="ratna")d=Math.max(0,d-1);dealt+=d;
-   sparkDraws+=cards.filter(c=>/Spark/.test(c.ab)).length;notes.push(`${STALLS[l].name.split(" ")[0].toLowerCase()} stall won ${mine}–${foePow}`)}
+  if(mine>foePow){let d=mine-foePow;if(cards.some(c=>/Pierce/.test(c.ab)))d+=1;
+   if(foe&&!foe.burned&&/Veil/.test(foe.ab))d=Math.ceil(d/2);
+   if(foe&&foe.sig==="ratna")d=Math.max(0,d-1);dealt+=d;
+   sparkDraws+=cards.reduce((n,c)=>n+(c.ab.match(/Spark: draw (\d)/)?+c.ab.match(/Spark: draw (\d)/)[1]:/Spark/.test(c.ab)?1:0),0);
+   notes.push(`${STALLS[l].name.split(" ")[0].toLowerCase()} stall won ${mine}–${foePow}`)}
   else if(foePow>mine){let d=foePow-mine;
+   if(foe&&!foe.burned&&/Pierce/.test(foe.ab))d+=1;
    if(cards.some(c=>/Veil/.test(c.ab)))d=Math.ceil(d/2);
    taken+=d;notes.push(`${STALLS[l].name.split(" ")[0].toLowerCase()} stall lost ${mine}–${foePow}`)}
   else if(mine>0)notes.push(`${STALLS[l].name.split(" ")[0].toLowerCase()} stall tied ${mine}–${foePow}`)});
@@ -733,6 +780,7 @@ function endTurn(){if(G.busy||G.over)return;G.busy=true;render();
  render();
 }
 function checkEnd(){
+ if(G.over||G.busy)return true;
  if(G.playerHp<=0&&G.rivalHp<=0)return endGame(false);
  if(G.rivalHp<=0){
   if(G.quick){G.beaten=1;return endGame(true)}
@@ -748,20 +796,22 @@ function checkEnd(){
 }
 function endGame(won){G.over=true;$("log").style.display="none";render();
  setTimeout(()=>{$("duel").style.display="none";$("end-screen").style.display="flex";
-  $("end-title").textContent=won?"The Market Is Honest Again!":"Out of Lantern Light…";
-  if(won)G.beaten=RIVALS.length;
+  $("end-title").textContent=won?(G.quick?"Quick Duel Won!":"The Market Is Honest Again!"):"Out of Lantern Light…";
+  if(won&&!G.quick)G.beaten=RIVALS.length;
+  $("again-btn").textContent=G.quick?"↻ Quick duel again":"↻ Play again";
   const score=liveScore();
   try{if(score>bestScore())localStorage.setItem('owel.best',score)}catch(e){}
   $("end-speech").innerHTML=won
-   ?"“Hoot hoot! Every stall is honest again, guest. The lanterns burn true, the drums beat fair — and this owl gets his satay. <b>You are the Night Market's sharpest eye.</b>”"
+   ?(G.quick?"“Hoot! One dealer, fairly beaten, and every fake spotted. The full market of five still glows beyond the gate, guest.”"
+   :"“Hoot hoot! Every stall is honest again, guest. The lanterns burn true, the drums beat fair — and this owl gets his satay. <b>You are the Night Market's sharpest eye.</b>”")
    :`“Chin up, guest. <b>${RIVALS[G.rival].name}</b> keeps the till tonight, but we have seen their tells now. Inspect closer, counter smarter, and call only true fakes.”`;
   $("end-stats").innerHTML=
    `<div class="end-stat"><div class="v">${score}</div><div class="k">FINAL SCORE</div></div>
     <div class="end-stat"><div class="v">${G.beaten} / 5</div><div class="k">DEALERS BEATEN</div></div>
     <div class="end-stat"><div class="v">${G.caught} / ${G.called}</div><div class="k">FAKES CAUGHT</div></div>
     <div class="end-stat"><div class="v">${G.roundsTotal}</div><div class="k">ROUNDS PLAYED</div></div>`;
-  if(G.boons.length)$("end-stats").innerHTML+=`<div class="end-stat"><div class="v">${G.boons.map(b=>b.ic).join("")}</div><div class="k">BOONS: ${G.boons.map(b=>b.nm).join(", ").toUpperCase()}</div></div>`;
-  if(G.drafted.length)$("end-stats").innerHTML+=`<div class="end-stat"><div class="v">${G.drafted.length}</div><div class="k">DRAFTED: ${G.drafted.join(", ").toUpperCase()}</div></div>`;
+  $("end-extra").innerHTML=[G.boons.length?`Boons gathered: <b>${G.boons.map(b=>b.nm).join(" · ")}</b>`:"",
+   G.drafted.length?`Drafted into your deck: <b>${G.drafted.join(" · ")}</b>`:""].filter(Boolean).join("<br>");
   $("end-dealers").innerHTML=RIVALS.map((r,i)=>
    `<div class="end-dealer ${i<G.beaten?"beaten":""}">${r.face}<div class="nm">${r.name}</div><div class="st">${i<G.beaten?"✓ beaten fair":"still dealing…"}</div></div>`).join("");
   $("end-sub").textContent=won&&G.quick
@@ -773,13 +823,14 @@ function endGame(won){G.over=true;$("log").style.display="none";render();
 }
 
 /* ---------- sound & music ---------- */
-let AC=null,musicTimer=null,musicStep=0;
+let AC=null,musicTimer=null,musicStep=0,masterGain=null;
+function master(){if(!masterGain){masterGain=AC.createGain();masterGain.gain.value=SOUND?1:0;masterGain.connect(AC.destination)}return masterGain}
 const SCALE=[523.25,587.33,659.25,783.99,880,1046.5]; // C D E G A C pentatonic-ish
 const MELODY=[0,-1,2,4, 3,-1,2,1, 0,-1,2,3, 4,-1,3,2, 5,-1,4,3, 2,-1,1,2, 0,-1,-1,1, 2,-1,-1,-1];
 function pluck(freq,vol,dur,type){if(!AC)return;const o=AC.createOscillator(),g=AC.createGain();
  o.frequency.value=freq;o.type=type||"sine";
  g.gain.setValueAtTime(vol,AC.currentTime);g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+dur);
- o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+dur)}
+ o.connect(g).connect(master());o.start();o.stop(AC.currentTime+dur)}
 const MELODY2=[4,-1,5,4, 2,-1,3,2, 1,-1,2,3, 2,-1,1,0, 4,-1,5,4, 3,-1,2,1, 2,-1,3,2, 1,-1,0,-1];
 function musicTick(){if(!SOUND||!AC)return;const i=musicStep%MELODY.length;const n=MELODY[i];
  if(n>=0)pluck(SCALE[n],.045,1.6,"sine");
@@ -798,7 +849,7 @@ function startCrowd(){if(crowdOn||!AC)return;crowdOn=true;try{
  const f=AC.createBiquadFilter();f.type="lowpass";f.frequency.value=420;
  const g=AC.createGain();g.gain.value=.016;
  const lfo=AC.createOscillator(),lg=AC.createGain();lfo.frequency.value=.07;lg.gain.value=.007;
- lfo.connect(lg).connect(g.gain);src.connect(f).connect(g).connect(AC.destination);
+ lfo.connect(lg).connect(g.gain);src.connect(f).connect(g).connect(master());
  src.start();lfo.start()}catch(e){}}
 function startMusic(){if(musicTimer)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();
  if(AC.state==="suspended")AC.resume();startCrowd();musicTimer=setInterval(musicTick,340)}catch(e){}}
@@ -806,17 +857,17 @@ document.addEventListener("pointerdown",startMusic,{once:false});
 function beep(f,d){if(!SOUND)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();
  const o=AC.createOscillator(),g=AC.createGain();o.frequency.value=f;o.type="triangle";
  g.gain.setValueAtTime(.12,AC.currentTime);g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);
- o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(e){}}
+ o.connect(g).connect(master());o.start();o.stop(AC.currentTime+d)}catch(e){}}
 
 /* ---------- wire up ---------- */
 $("title-rivals").innerHTML=RIVALS.map(r=>`<div class="rival-chip">${r.face}<div class="nm">${r.name}</div><div class="rl">${r.role.split("·")[1]||""}</div><div class="hp">♥ ${r.hp} life</div></div>`).join("");
-$("title-fan").innerHTML=["Dragon Lantern","Barong Visage","Storm Dragon Kite","Thunder Kendang"]
+$("title-fan").innerHTML=["Dragon Lantern","Barong Visage","Layangan Lampu","Thunder Kendang"]
  .map(nm=>cardHTML(POOL.find(c=>c.nm===nm),"")).join("");
-$("codex-grid").innerHTML=POOL.map(c=>cardHTML(c,"small")).join("");
+$("codex-grid").innerHTML=["lantern","drum","mask","kite"].flatMap(su=>POOL.filter(c=>c.suit===su).sort((a,b)=>a.cost-b.cost||b.pow-a.pow)).map(c=>cardHTML(c,"small codex-card")).join("");
 if(bestScore()>0){$("best-pill").style.display="";$("best-n").textContent=bestScore()}
 document.querySelectorAll(".diff-btn").forEach(b=>b.onclick=()=>{DIFF=b.dataset.diff;
  document.querySelectorAll(".diff-btn").forEach(x=>x.classList.toggle("on",x===b));beep(700,.06)});
-function setSound(v){SOUND=v;if(v)startMusic();$("sound-btn").textContent=v?"♪ On":"♪ Off";$("sound-btn2").textContent=v?"Sound: on":"Sound: off"}
+function setSound(v){SOUND=v;if(masterGain)masterGain.gain.value=v?1:0;if(v)startMusic();$("sound-btn").textContent=v?"♪ On":"♪ Off";$("sound-btn2").textContent=v?"Sound: on":"Sound: off"}
 $("sound-btn").onclick=()=>setSound(!SOUND);
 $("sound-btn2").onclick=()=>setSound(!SOUND);
 $("menu-btn").onclick=()=>{$("duel").style.display="none";$("end-screen").style.display="none";$("title-screen").style.display="flex";
@@ -825,18 +876,23 @@ $("quick-btn").onclick=()=>{beep(660,.1);startGame(true)};
 $("codex-btn").onclick=()=>$("codex").classList.add("open");
 $("codex-close").onclick=()=>$("codex").classList.remove("open");
 function fitStage(){const sc=Math.min(1,innerWidth/1280,innerHeight/720);
- $("stage").style.transform=`scale(${sc})`;$("stage").style.transformOrigin="top center"}
+ $("stage").style.transform=`scale(${sc})`;$("stage").style.transformOrigin="top center";
+ $("stage").style.marginTop=Math.max(0,(innerHeight-720*sc)/2)+"px"}
 addEventListener("resize",fitStage);fitStage();
 $("play-btn").onclick=()=>{beep(660,.1);startGame()};
-$("again-btn").onclick=startGame;
+$("again-btn").onclick=()=>startGame(G&&G.quick);
 $("how-btn").onclick=()=>$("howto").classList.add("open");
 $("how-close").onclick=()=>$("howto").classList.remove("open");
+$("howto").onclick=e=>{if(e.target===$("howto"))$("howto").classList.remove("open")};
+$("codex").onclick=e=>{if(e.target===$("codex"))$("codex").classList.remove("open")};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("howto").classList.remove("open");$("codex").classList.remove("open")}});
 $("end-btn").onclick=endTurn;
 $("undo-btn").onclick=undoPlay;
 $("fake-btn").onclick=callFake;
 $("hint-btn").onclick=hint;
 document.addEventListener("keydown",e=>{
  if(!$("duel").style.display||$("duel").style.display==="none")return;
+ if($("draft-screen").style.display==="flex"||$("boon-screen").style.display==="flex")return;
  const k=e.key.toLowerCase();
  if(k>="1"&&k<="7"&&G.hand[+k-1])selectCard(+k-1);
  else if(k==="q")playToLane(0);else if(k==="w")playToLane(1);else if(k==="e")playToLane(2);

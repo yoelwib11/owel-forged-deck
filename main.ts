@@ -12,17 +12,19 @@
 // beats Mask, Mask beats Kite, Kite beats Drum, Drum beats Lantern) for
 // +2 power; two of a suit in a round combo for +1 each; the featured stall
 // grants +1. Every round the dealer announces their intent face-up and the
-// player answers with 3 coins. The signature mechanic is deduction: some
+// player answers with 4 coins. The signature mechanic is deduction: some
 // dealer cards are forged, each carrying exactly one visual tell — a
 // crooked dashed maker's stamp, a shadow falling the wrong way, garish
 // off-hue artwork, or a misspelt suit name. The player inspects a card
 // under Owel the owl's magnifier and may call "FAKE!" for 1 coin: right,
-// and the card burns and the dealer loses 3 life; wrong, and the player
+// and the card burns and the dealer loses 4 life; wrong, and the player
 // loses 2. Owel frames the story and gives hints. Layered night-market
 // diorama (string lanterns, ferris wheel, striped stall awnings), big
 // readable cards with cost and power badges, visible life totals, title,
 // win and loss screens, keyboard play (1-7, Q/W/E, Enter, F, H), and
-// synthesized WebAudio. No network requests; all assets are local.
+// 44 artifact cards (eleven per suit) with real abilities; combat abilities
+// work for whoever plays the card, dealer included. Synthesized WebAudio
+// gamelan soundscape. No network requests; all assets are local.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
