@@ -95,9 +95,9 @@ button{font-family:inherit;cursor:pointer}
 .stall.featured{border-color:#ffd35c;box-shadow:0 0 0 3px #ffb52e66,0 14px 28px #000a}
 .stall .feat{position:absolute;right:8px;bottom:6px;background:#ffb52e;color:#3a1c05;font-size:12px;font-weight:900;border-radius:999px;padding:2px 9px;z-index:3}
 .lane{display:flex;justify-content:center;gap:6px;min-height:152px;align-items:flex-start}
-.lane .side-col{text-align:center}
-.lane .side-col .pcard{display:inline-block}
-.lane .side-col .pcard+.pcard{margin-left:-58px}
+.lane .side-col{text-align:center;white-space:nowrap;min-width:116px}
+.lane .side-col .pcard{display:inline-block;vertical-align:top}
+.lane .side-col .pcard+.pcard{margin-left:-66px;box-shadow:-6px 10px 20px #000a}
 .lane .vs-col{align-self:center;font-weight:900;color:#ffd35c;font-size:17px;width:26px;text-align:center}
 .lane-label{text-align:center;font-size:13px;letter-spacing:.18em;color:#e8cf9f;margin:2px 0 5px;font-weight:700}
 .vs{text-align:center;font-size:15px;font-weight:900;color:#ffd35c;margin-top:4px;min-height:20px}
@@ -245,7 +245,7 @@ button{font-family:inherit;cursor:pointer}
 <div class="howto" id="howto"><div class="card">
   <h2>How to play</h2>
   <ul>
-    <li><b>Five dealers</b> guard the night market, weakest first. Beat each one's life total to reach the next stall; your life carries over (+6 healed between dealers).</li>
+    <li><b>Five dealers</b> guard the night market, weakest first. Beat each one's life total to reach the next stall; your life carries over (+8 healed between dealers).</li>
     <li>Each round the dealer <b>announces their intent</b>: their cards are played face-up on the three stalls before you move. You get <b>4 coins</b> a round.</li>
     <li>Click a card in your hand, then click a stall to play it there (keys 1–5, then Q/W/E). Card cost is the gold coin, power is the red badge.</li>
     <li><b>Counter suits</b> gain +2 power: Lantern beats Mask, Mask beats Kite, Kite beats Drum, Drum beats Lantern. Two cards of one suit in a round combo for +1 each.</li>
@@ -310,7 +310,7 @@ const RIVALS=[
  {name:"Darto the Kite Mechanic",role:"Dealer IV · his kites fly on counterfeit wind",hp:18,suits:["kite","kite","drum"],fake:.45,
   face:'<img src="assets/dealer-4-darto.jpg" alt="Darto the Kite Mechanic">',
   taunt:"“Mind the tails, kid. Paper remembers a liar.”",win:"Darto's finest kite folds itself into a white flag."},
- {name:"Madame Lintang",role:"Dealer V · the Forged-Deck Queen herself",hp:22,suits:["lantern","drum","mask","kite"],fake:.5,
+ {name:"Madame Lintang",role:"Dealer V · the Forged-Deck Queen herself",hp:20,suits:["lantern","drum","mask","kite"],fake:.5,
   face:'<img src="assets/dealer-5-lintang.jpg" alt="Madame Lintang">',
   taunt:"“So. The little owl found my market. Shuffle, darling.”",win:"Madame Lintang's forged deck burns like paper lanterns at dawn."}
 ];
@@ -419,6 +419,11 @@ function render(){
    if(e.target.closest(".rival-slot"))return; playToLane(+el.dataset.lane)});
  document.querySelectorAll(".rival-slot").forEach(el=>el.onclick=()=>inspect(+el.dataset.lane));
  renderInspect();
+ const fakesLeft=G.intent.filter(c=>c&&c.forged&&!c.burned).length;
+ const faceUp=G.intent.filter(c=>c).length;
+ $("intent-text").innerHTML=`${r.name.split(" ")[0]} plays <b>${faceUp} cards</b> face-up. `+
+  (fakesLeft?`<span class="fake-note">Owel smells ${fakesLeft} forged card${fakesLeft>1?"s":""} among them…</span>`
+            :`<span class="fake-note">Owel is watching every stamp…</span>`);
  $("end-btn").disabled=G.busy||G.over;
 }
 function renderInspect(){
@@ -482,10 +487,10 @@ function endTurn(){if(G.busy||G.over)return;G.busy=true;render();
  const totals=laneTotals();let dealt=0,taken=0;const notes=[];
  G.lanes.forEach((cards,l)=>{const foe=G.intent[l];const foePow=foe&&!foe.burned?foe.pow:0;
   const mine=totals[l].total;
-  if(mine>foePow){let d=mine-foePow;if(cards.some(c=>/Pierce/.test(c.ab)))d+=1;dealt+=d;notes.push(`${STALLS[l].name.split(" ")[1]} stall won ${mine}–${foePow}`)}
+  if(mine>foePow){let d=mine-foePow;if(cards.some(c=>/Pierce/.test(c.ab)))d+=1;dealt+=d;notes.push(`${STALLS[l].name.split(" ")[0].toLowerCase()} stall won ${mine}–${foePow}`)}
   else if(foePow>mine){let d=foePow-mine;
-   taken+=d;notes.push(`${STALLS[l].name.split(" ")[1]} stall lost ${mine}–${foePow}`)}
-  else if(mine>0)notes.push(`${STALLS[l].name.split(" ")[1]} stall tied ${mine}–${foePow}`)});
+   taken+=d;notes.push(`${STALLS[l].name.split(" ")[0].toLowerCase()} stall lost ${mine}–${foePow}`)}
+  else if(mine>0)notes.push(`${STALLS[l].name.split(" ")[0].toLowerCase()} stall tied ${mine}–${foePow}`)});
  if(G.shield&&taken){const blocked=Math.min(G.shield,taken);taken-=blocked;notes.push(`shield blocked ${blocked}`)}
  G.rivalHp-=dealt;G.playerHp-=taken;
  G.lanes.flat().forEach(c=>G.discard.push(c));
@@ -502,8 +507,8 @@ function endTurn(){if(G.busy||G.over)return;G.busy=true;render();
 function checkEnd(){
  if(G.rivalHp<=0){
   if(G.rival>=RIVALS.length-1)return endGame(true);
-  const beaten=RIVALS[G.rival];G.beaten++;G.rival++;G.playerHp=Math.min(G.playerMax,G.playerHp+6);draw(2);
-  log(beaten.win+" (+6 life, draw 2)");beep(784,.2);setTimeout(()=>beep(1046,.25),160);
+  const beaten=RIVALS[G.rival];G.beaten++;G.rival++;G.playerHp=Math.min(G.playerMax,Math.max(0,G.playerHp)+8);draw(2);
+  log(beaten.win+" (+8 life, draw 2)");beep(784,.2);setTimeout(()=>beep(1046,.25),160);
   startDuel(false);return true;
  }
  if(G.playerHp<=0)return endGame(false);
