@@ -21,19 +21,19 @@ button{font-family:inherit;cursor:pointer}
 .btn.red{background:linear-gradient(#ff7a5c,#d92c1c);color:#fff;border-color:#5f0f08;box-shadow:0 5px 0 #5f0f08}
 .btn.ghost{background:#2a1458cc;color:#ffe9b0;border-color:#ffb52e;box-shadow:none}
 /* ---------- title / end screens ---------- */
-.screen{position:absolute;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;padding-top:34px}
+.screen{position:absolute;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;padding-top:66px}
 .poster{text-align:center;transform:rotate(-1.2deg)}
-.poster .kicker{letter-spacing:.42em;font-size:15px;color:#ffd35c;font-weight:700;text-shadow:0 2px 8px #000}
-.poster h1{font-size:62px;line-height:.98;color:#fff3d6;text-shadow:0 3px 0 #b45309,0 7px 0 #7c2d12,0 14px 34px #000;font-variant:small-caps}
+.poster .kicker{display:inline-block;letter-spacing:.42em;font-size:15px;color:#ffd35c;font-weight:700;background:#120826b8;padding:5px 18px 5px 24px;border-radius:999px}
+.poster h1{font-size:56px;line-height:.98;color:#fff3d6;text-shadow:0 3px 0 #b45309,0 7px 0 #7c2d12,0 14px 34px #000;font-variant:small-caps}
 .poster h1 .accent{color:#ffb52e}
 .poster .sub{margin-top:7px;font-size:19px;font-style:italic;color:#ffe9b0;text-shadow:0 2px 8px #000}
-.title-row{display:flex;gap:26px;align-items:center;margin-top:16px}
-.owel-frame{width:158px;height:158px;border-radius:50%;overflow:hidden;border:6px solid #ffb52e;box-shadow:0 14px 34px #000a;background:#f7ead2}
+.title-row{display:flex;gap:26px;align-items:center;margin-top:12px}
+.owel-frame{width:146px;height:146px;border-radius:50%;overflow:hidden;border:6px solid #ffb52e;box-shadow:0 14px 34px #000a;background:#f7ead2}
 .owel-frame img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
 .speech{max-width:560px;background:#fff8e6;color:var(--ink);border-radius:18px;padding:13px 18px;font-size:16.5px;line-height:1.45;box-shadow:0 12px 28px #0009;position:relative}
 .speech:before{content:"";position:absolute;left:-14px;top:56px;border:8px solid transparent;border-right-color:#fff8e6}
 .speech b{color:#b45309}
-.rival-line{display:flex;gap:14px;margin-top:16px}
+.rival-line{display:flex;gap:14px;margin-top:12px}
 .rival-chip{width:176px;background:#1d0f42d9;border:2px solid #ffb52e88;border-radius:14px;padding:10px 8px 8px;text-align:center;box-shadow:0 10px 20px #0008}
 .rival-chip img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid #ffb52e}
 .rival-chip .nm{font-weight:900;font-size:15px;color:#ffe9b0;line-height:1.15}
@@ -45,7 +45,7 @@ button{font-family:inherit;cursor:pointer}
 .howto .card{background:#fff8e6;color:var(--ink);width:760px;border-radius:20px;padding:28px 34px;box-shadow:0 24px 60px #000}
 .howto h2{font-size:32px;margin-bottom:12px;color:#7c2d12}
 .howto li{font-size:18px;line-height:1.5;margin:7px 0 7px 22px}
-.end-title{font-size:72px;color:#fff3d6;text-shadow:0 3px 0 #b45309,0 7px 0 #7c2d12,0 14px 34px #000;text-align:center;font-variant:small-caps}
+.end-title{font-size:62px;color:#fff3d6;text-shadow:0 3px 0 #b45309,0 7px 0 #7c2d12,0 14px 34px #000;text-align:center;font-variant:small-caps}
 .end-panel{margin-top:18px;width:880px;background:#1d0f42d9;border:2px solid #ffb52e88;border-radius:18px;padding:16px 22px;box-shadow:0 14px 30px #0009}
 .end-panel .row{display:flex;gap:18px;align-items:center}
 .end-panel .speech{flex:1;max-width:none;font-size:16px}
@@ -107,10 +107,10 @@ button{font-family:inherit;cursor:pointer}
 .pcard.small{width:110px;height:148px;padding:6px 7px}
 .pcard .cost{position:absolute;left:-9px;top:-9px;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe27a,#f59e0b);border:3px solid #7c2d12;font-weight:900;font-size:18px;display:flex;align-items:center;justify-content:center;z-index:2}
 .pcard .pow{position:absolute;right:-9px;top:-9px;width:36px;height:36px;border-radius:10px;background:linear-gradient(#ff7a5c,#d92c1c);border:3px solid #5f0f08;color:#fff;font-weight:900;font-size:19px;display:flex;align-items:center;justify-content:center;z-index:2;transform:rotate(4deg)}
-.pcard .art{height:56px;border-radius:10px;display:flex;align-items:center;justify-content:center;border:2px solid #0003;overflow:hidden;position:relative}
-.pcard.small .art{height:44px}
+.pcard .art{height:62px;border-radius:10px;display:flex;align-items:center;justify-content:center;border:2px solid #7c2d1266;overflow:hidden;position:relative;background:#241040}
+.pcard.small .art{height:50px}
 
-.pcard .art img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;display:block}
+.pcard .art img{width:100%;height:100%;object-fit:cover;object-position:50% 46%;display:block}
 .pcard .nm{font-weight:900;font-size:14.5px;line-height:1.12;margin-top:5px;min-height:32px}
 .pcard.small .nm{font-size:13.5px;min-height:27px;margin-top:4px}
 .pcard .suit{font-size:10.5px;font-weight:900;letter-spacing:0;white-space:nowrap}
@@ -132,11 +132,11 @@ button{font-family:inherit;cursor:pointer}
 .art-mask{background:radial-gradient(circle at 50% 42%,#c9f5ee,#159a8c 80%)}
 .art-kite{background:radial-gradient(circle at 50% 42%,#e6dcff,#7c4dff 80%)}
 /* forged tells */
-.forge-stamp .stamp{transform:rotate(24deg) translate(2px,-3px);border-style:dashed}
+.forge-stamp .stamp{transform:rotate(24deg) translate(-3px,-4px);border-style:dashed;border-width:3px}
 .forge-shadow .shadowbar{left:-11px;right:auto;width:80%;height:7px;bottom:3px;background:#0009;transform:skewX(-34deg)}
 .forge-shadow .art img{filter:drop-shadow(-7px 5px 0 rgba(0,0,0,.4))}
-.forge-stripe .art img{filter:hue-rotate(20deg) saturate(1.22)}
-.forge-stripe .art:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 0 44%,rgba(255,0,168,.13) 52%,transparent 62%)}
+.forge-stripe .art img{filter:hue-rotate(24deg) saturate(1.28) brightness(1.04)}
+.forge-stripe .art:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,0,168,.15) 0 7px,transparent 7px 15px,rgba(0,229,255,.11) 15px 21px,transparent 21px 30px)}
 .forge-spell .suit{letter-spacing:.05em}
 /* ---------- player zone / side ---------- */
 #player-zone{position:absolute;left:16px;top:460px;width:912px;height:248px;background:linear-gradient(#5b3418e6,#3a1c10f2);border:2px solid #8a5a2b;border-radius:16px;box-shadow:0 14px 28px #000a;padding:12px 16px}
@@ -153,7 +153,7 @@ button{font-family:inherit;cursor:pointer}
 #inspect h3{font-size:15px;letter-spacing:.14em;color:#b45309}
 #inspect-body{flex:1;display:flex;gap:14px;align-items:center;justify-content:center;padding:8px 0}
 #inspect .pcard{width:150px;height:212px}
-#inspect .pcard .art{height:88px}
+#inspect .pcard .art{height:96px}
 #inspect .pcard .nm{font-size:17px}#inspect .pcard .ab{font-size:13.5px}
 #inspect-note{font-size:15px;line-height:1.4;color:#5b3a1a;min-height:42px}
 #inspect .btn{width:100%;margin-top:8px}
@@ -296,7 +296,7 @@ const POOL=[
  ["Moonlit Disguise","mask",2,5,""], ["Queen's Painted Mask","mask",3,6,""],
  ["Paper Kite","kite",1,2,""], ["Swallow Kite","kite",2,4,"Gain 1 coin."],
  ["Storm Dragon Kite","kite",3,6,""], ["Tailwind Charm","kite",1,3,"Heal 1."]
-].map(([nm,suit,cost,pow,ab])=>({nm,suit,cost,pow,ab}));
+].map(([nm,suit,cost,pow,ab])=>({nm,suit,cost,pow,ab,slug:nm.toLowerCase().replace(/'/g,"").replace(/[^a-z]+/g,"-").replace(/^-|-$/g,"")}));
 const RIVALS=[
  {name:"Sari the Lantern Keeper",role:"Dealer I · her paper lamps never lie — mostly",hp:12,suits:["lantern","lantern","mask"],fake:.3,
   face:'<img src="assets/dealer-1-sari.jpg" alt="Sari the Lantern Keeper">',
@@ -348,7 +348,7 @@ function nextRound(){
  render();
  const fakes=G.intent.filter(c=>c&&c.forged).length;
  $("intent-text").innerHTML=`${RIVALS[G.rival].name.split(" ")[0]} plays <b>${n} cards</b> face-up. `+
-  (fakes?`<span class="fake-note">Owel smells ${fakes} forged card${fakes>1?"s":""} among them…</span>`:`<span class="fake-note">Owel smells a forgery in the air…</span>`);
+  (fakes?`<span class="fake-note">Owel smells ${fakes} forged card${fakes>1?"s":""} among them…</span>`:`<span class="fake-note">Owel is watching every stamp…</span>`);
 }
 function say(html){$("owel-say").innerHTML=html}
 function log(t){$("log").textContent=t}
@@ -362,7 +362,7 @@ function cardHTML(c,cls){
  const forge=c.forged?` forge-${c.tell}`:"";
  return `<div class="pcard ${cls||""}${forge}${c.burned?" burned":""}" data-suit="${c.suit}">
   <div class="cost">${c.cost}</div><div class="pow">${c.pow}</div>
-  <div class="art art-${c.suit}"><img src="assets/art-${c.suit}.jpg" alt="${suit.name} artifact"></div>
+  <div class="art art-${c.suit}"><img src="assets/art-${c.slug}.jpg" alt="${c.nm}"></div>
   <div class="nm">${c.nm}</div>
   <div class="suit suit-${c.suit}">${suitName} ▸ ${SUITS[suit.beats].name}</div>
   <div class="ab">${c.ab||"A trusty artifact."}</div>
@@ -555,13 +555,14 @@ document.addEventListener("keydown",e=>{
 });
 /* screenshot / demo states: #duel #inspect #win #lose */
 const demo=location.hash.replace("#","");
-if(demo==="duel"||demo==="inspect"){startGame();
+if(demo==="duel"||demo==="inspect"||demo.startsWith("tell-")){startGame();
  // stage a readable mid-duel: guarantee a forged card to inspect
  const fakeLane=G.intent.findIndex(c=>c);
  if(fakeLane>=0&&!G.intent.some(c=>c&&c.forged)){G.intent[fakeLane].forged=true;G.intent[fakeLane].tell="stamp"}
  const affordable=G.hand.findIndex(c=>c.cost<=G.coins);
  if(affordable>=0){G.selected=affordable;playToLane(fakeLane>=0?fakeLane:0)}
  if(demo==="inspect"){const fl=G.intent.findIndex(c=>c&&c.forged);if(fl>=0)inspect(fl)}
+ if(demo.startsWith("tell-")){const fl=G.intent.findIndex(c=>c);if(fl>=0){G.intent[fl].forged=true;G.intent[fl].tell=demo.slice(5);inspect(fl)}}
  render();
 }
 if(demo==="win"||demo==="lose"){startGame();G.rival=demo==="win"?4:2;G.called=9;G.caught=8;
