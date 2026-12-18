@@ -35,7 +35,7 @@ button{font-family:inherit;cursor:pointer}
 .speech b{color:#b45309}
 .rival-line{display:flex;gap:14px;margin-top:16px}
 .rival-chip{width:176px;background:#1d0f42d9;border:2px solid #ffb52e88;border-radius:14px;padding:10px 8px 8px;text-align:center;box-shadow:0 10px 20px #0008}
-.rival-chip svg{width:58px;height:58px}
+.rival-chip img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid #ffb52e}
 .rival-chip .nm{font-weight:900;font-size:15px;color:#ffe9b0;line-height:1.15}
 .rival-chip .rl{font-size:12.5px;font-style:italic;color:#d8c7ff}
 .rival-chip .hp{font-size:13px;color:#ff9d8a;font-weight:700}
@@ -55,13 +55,13 @@ button{font-family:inherit;cursor:pointer}
 .pill .heart{color:#ff6b57}.pill .coin{color:#ffd35c}
 #campaign{display:flex;gap:6px;margin-left:auto}
 .camp-dot{width:34px;height:34px;border-radius:50%;border:2px solid #ffb52e88;background:#1d0f42;overflow:hidden;opacity:.55}
-.camp-dot svg{width:100%;height:100%}
+.camp-dot img{width:100%;height:100%;object-fit:cover;display:block}
 .camp-dot.now{opacity:1;border-color:#ffd35c;box-shadow:0 0 12px #ffb52e}
 .camp-dot.done{opacity:.9;filter:grayscale(.7)}
 #rival-zone{position:absolute;left:16px;top:66px;width:912px;height:118px;display:flex;gap:16px;align-items:stretch}
 #rival-card{flex:1;background:linear-gradient(100deg,#2a1458e6,#4a1550e6);border:2px solid #ffb52e88;border-radius:16px;padding:10px 16px;display:flex;gap:16px;align-items:center;box-shadow:0 12px 26px #0009}
 #rival-portrait{width:94px;height:94px;border-radius:50%;background:radial-gradient(circle at 50% 32%,#ffe9b0,#f2a65a);border:4px solid #ffb52e;overflow:hidden;flex:none}
-#rival-portrait svg{width:100%;height:100%}
+#rival-portrait img{width:100%;height:100%;object-fit:cover;display:block}
 #rival-info{flex:1}
 #rival-name{font-size:27px;font-weight:900;color:#fff3d6;line-height:1.05}
 #rival-role{font-style:italic;color:#d8c7ff;font-size:15.5px}
@@ -81,26 +81,29 @@ button{font-family:inherit;cursor:pointer}
 .awning span{background:#2b1608cc;padding:2px 14px;border-radius:999px}
 .stall.featured{border-color:#ffd35c;box-shadow:0 0 0 3px #ffb52e66,0 14px 28px #000a}
 .stall .feat{position:absolute;right:8px;bottom:6px;background:#ffb52e;color:#3a1c05;font-size:12px;font-weight:900;border-radius:999px;padding:2px 9px;z-index:3}
-.lane{display:flex;justify-content:center;gap:8px;min-height:150px;align-items:flex-start}
+.lane{display:flex;justify-content:center;gap:6px;min-height:152px;align-items:flex-start}
 .lane .side-col{text-align:center}
 .lane .side-col .pcard{display:inline-block}
 .lane .side-col .pcard+.pcard{margin-left:-58px}
 .lane .vs-col{align-self:center;font-weight:900;color:#ffd35c;font-size:17px;width:26px;text-align:center}
 .lane-label{text-align:center;font-size:13px;letter-spacing:.18em;color:#e8cf9f;margin:2px 0 5px;font-weight:700}
 .vs{text-align:center;font-size:15px;font-weight:900;color:#ffd35c;margin-top:4px;min-height:20px}
-.empty-slot{width:104px;height:142px;border:3px dashed #e8cf9f55;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#e8cf9f88;font-style:italic;font-size:14px;text-align:center;padding:8px}
+.empty-slot{width:110px;height:148px;border:3px dashed #e8cf9f55;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#e8cf9f88;font-style:italic;font-size:14px;text-align:center;padding:8px}
 /* ---------- cards ---------- */
 .pcard{position:relative;width:118px;height:160px;border-radius:14px;background:linear-gradient(160deg,#fffaf0,#ffe9c4);color:var(--ink);border:3px solid #7c2d12;box-shadow:0 10px 20px #000a;padding:7px 8px;flex:none;transition:transform .15s,box-shadow .15s}
-.pcard.small{width:104px;height:142px}
+.pcard.small{width:110px;height:148px;padding:6px 7px}
 .pcard .cost{position:absolute;left:-9px;top:-9px;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe27a,#f59e0b);border:3px solid #7c2d12;font-weight:900;font-size:18px;display:flex;align-items:center;justify-content:center;z-index:2}
 .pcard .pow{position:absolute;right:-9px;top:-9px;width:36px;height:36px;border-radius:10px;background:linear-gradient(#ff7a5c,#d92c1c);border:3px solid #5f0f08;color:#fff;font-weight:900;font-size:19px;display:flex;align-items:center;justify-content:center;z-index:2;transform:rotate(4deg)}
-.pcard .art{height:56px;border-radius:10px;display:flex;align-items:center;justify-content:center;border:2px solid #0003;overflow:hidden}
-.pcard.small .art{height:54px}
+.pcard .art{height:56px;border-radius:10px;display:flex;align-items:center;justify-content:center;border:2px solid #0003;overflow:hidden;position:relative}
+.pcard.small .art{height:44px}
+.pcard.small .art svg{width:42px;height:42px}
 .pcard .art svg{width:50px;height:50px}
 .pcard .nm{font-weight:900;font-size:14.5px;line-height:1.12;margin-top:5px;min-height:32px}
-.pcard.small .nm{font-size:13px;min-height:30px}
-.pcard .suit{font-size:10px;font-weight:900;letter-spacing:0;white-space:nowrap}
-.pcard .ab{font-size:11.5px;line-height:1.22;color:#5b3a1a;margin-top:2px;padding-right:26px}
+.pcard.small .nm{font-size:13.5px;min-height:27px;margin-top:4px}
+.pcard .suit{font-size:10.5px;font-weight:900;letter-spacing:0;white-space:nowrap}
+.pcard .ab{font-size:12px;line-height:1.2;color:#4a2c10;margin-top:2px;padding-right:25px}
+.pcard.small .ab{font-size:12.5px;font-weight:700}
+.pcard.small .suit{font-size:9.5px;letter-spacing:-.02em}
 .pcard .stamp{position:absolute;right:6px;bottom:6px;width:30px;height:30px;border:2.5px solid #b91c1c99;border-radius:50%;color:#b91c1c99;font-size:9px;font-weight:900;display:flex;align-items:center;justify-content:center;transform:rotate(-12deg);letter-spacing:.02em}
 .pcard .shadowbar{position:absolute;left:8px;right:8px;bottom:5px;height:5px;border-radius:3px;background:#0002}
 .pcard.selectable{cursor:pointer}.pcard.selectable:hover{transform:translateY(-10px) rotate(-1deg)}
@@ -117,8 +120,10 @@ button{font-family:inherit;cursor:pointer}
 .art-kite{background:radial-gradient(circle at 50% 42%,#e6dcff,#7c4dff 80%)}
 /* forged tells */
 .forge-stamp .stamp{transform:rotate(24deg) translate(2px,-3px);border-style:dashed}
-.forge-shadow .shadowbar{left:auto;right:-4px;width:70%;background:#0007;transform:skewX(-24deg)}
-.forge-stripe .art{filter:hue-rotate(72deg) saturate(1.5)}
+.forge-shadow .shadowbar{left:-11px;right:auto;width:80%;height:7px;bottom:3px;background:#0009;transform:skewX(-34deg)}
+.forge-shadow .art svg{filter:drop-shadow(-8px 6px 0 rgba(0,0,0,.45))}
+.forge-stripe .art{filter:hue-rotate(34deg) saturate(1.35)}
+.forge-stripe .art:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 13px,rgba(255,0,168,.24) 13px 19px,transparent 21px 35px)}
 .forge-spell .suit{letter-spacing:.05em}
 /* ---------- player zone / side ---------- */
 #player-zone{position:absolute;left:16px;top:460px;width:912px;height:248px;background:linear-gradient(#5b3418e6,#3a1c10f2);border:2px solid #8a5a2b;border-radius:16px;box-shadow:0 14px 28px #000a;padding:12px 16px}
@@ -272,25 +277,21 @@ const POOL=[
  ["Paper Kite","kite",1,2,""], ["Swallow Kite","kite",2,4,"Gain 1 coin."],
  ["Storm Dragon Kite","kite",3,6,""], ["Tailwind Charm","kite",1,3,"Heal 1."]
 ].map(([nm,suit,cost,pow,ab])=>({nm,suit,cost,pow,ab}));
-function portrait(skin,hair,hat,extra){return `<svg viewBox="0 0 100 100"><circle cx="50" cy="56" r="30" fill="${skin}"/>${hair}${hat}
-<circle cx="39" cy="54" r="3.4" fill="#2b1608"/><circle cx="61" cy="54" r="3.4" fill="#2b1608"/>
-<path d="M40 70 Q50 77 60 70" fill="none" stroke="#7c2d12" stroke-width="3" stroke-linecap="round"/>
-<circle cx="31" cy="65" r="5" fill="#ff9d8a" opacity=".65"/><circle cx="69" cy="65" r="5" fill="#ff9d8a" opacity=".65"/>${extra||""}</svg>`}
 const RIVALS=[
  {name:"Sari the Lantern Keeper",role:"Dealer I · her paper lamps never lie — mostly",hp:12,suits:["lantern","lantern","mask"],fake:.3,
-  face:portrait("#f2c49b",'<path d="M20 52 Q16 18 50 16 Q84 18 80 52 L72 52 Q74 30 50 28 Q26 30 28 52Z" fill="#3a2410"/>','<circle cx="50" cy="14" r="9" fill="#3a2410"/><circle cx="50" cy="14" r="4" fill="#ffb52e"/>'),
+  face:'<img src="assets/dealer-1-sari.jpg" alt="Sari the Lantern Keeper">',
   taunt:"“Pick a lamp, dear. Mind the stamps.”",win:"Sari bows and lights your way deeper into the market."},
  {name:"Bimo the Drum Busker",role:"Dealer II · every beat hides a bluff",hp:14,suits:["drum","drum","kite"],fake:.35,
-  face:portrait("#c98a5a",'<path d="M22 44 Q24 20 50 20 Q76 20 78 44 L70 40 Q66 28 50 28 Q34 28 30 40Z" fill="#17100a"/>','<path d="M18 34 Q50 14 82 34 L82 26 Q50 6 18 26Z" fill="#e64533"/><rect x="44" y="8" width="12" height="8" rx="3" fill="#ffd35c"/>'),
+  face:'<img src="assets/dealer-2-bimo.jpg" alt="Bimo the Drum Busker">',
   taunt:"“Hear that rhythm? One drum is hollow, friend.”",win:"Bimo laughs, tosses you his drumsticks, and steps aside."},
  {name:"Ratna the Mask Painter",role:"Dealer III · a hundred faces, one honest",hp:16,suits:["mask","mask","lantern"],fake:.4,
-  face:portrait("#f6cf9f",'<path d="M18 70 Q12 22 50 18 Q88 22 82 70 L72 70 Q76 34 50 30 Q24 34 28 70Z" fill="#5b21b6"/>','<path d="M28 24 Q50 10 72 24" fill="none" stroke="#ffd35c" stroke-width="5"/><circle cx="50" cy="15" r="5" fill="#e64533"/>'),
+  face:'<img src="assets/dealer-3-ratna.jpg" alt="Ratna the Mask Painter">',
   taunt:"“Admire my masks. One of them winks wrong.”",win:"Ratna removes her mask — smiling, and beaten fairly."},
  {name:"Darto the Kite Mechanic",role:"Dealer IV · his kites fly on counterfeit wind",hp:18,suits:["kite","kite","drum"],fake:.45,
-  face:portrait("#a96f42",'<path d="M24 42 Q28 22 50 22 Q72 22 76 42 L68 38 Q64 30 50 30 Q36 30 32 38Z" fill="#241a12"/>','<rect x="24" y="24" width="52" height="10" rx="5" fill="#159a8c"/><circle cx="38" cy="29" r="7" fill="none" stroke="#ffd35c" stroke-width="3.4"/><circle cx="62" cy="29" r="7" fill="none" stroke="#ffd35c" stroke-width="3.4"/>'),
+  face:'<img src="assets/dealer-4-darto.jpg" alt="Darto the Kite Mechanic">',
   taunt:"“Mind the tails, kid. Paper remembers a liar.”",win:"Darto's finest kite folds itself into a white flag."},
  {name:"Madame Lintang",role:"Dealer V · the Forged-Deck Queen herself",hp:22,suits:["lantern","drum","mask","kite"],fake:.5,
-  face:portrait("#f2c49b",'<path d="M16 78 Q8 20 50 14 Q92 20 84 78 L72 78 Q78 34 50 28 Q22 34 28 78Z" fill="#120826"/>','<path d="M30 22 L38 6 L50 18 L62 6 L70 22 Q50 14 30 22Z" fill="#ffd35c" stroke="#b45309" stroke-width="2"/><circle cx="50" cy="17" r="4" fill="#e64533"/>','<circle cx="50" cy="86" r="5" fill="#7c4dff"/>'),
+  face:'<img src="assets/dealer-5-lintang.jpg" alt="Madame Lintang">',
   taunt:"“So. The little owl found my market. Shuffle, darling.”",win:"Madame Lintang's forged deck burns like paper lanterns at dawn."}
 ];
 const STALLS=[{name:"LANTERN STALL",cls:"a"},{name:"DRUM STALL",cls:"b"},{name:"MASK STALL",cls:"c"}];
