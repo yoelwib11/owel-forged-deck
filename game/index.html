@@ -46,7 +46,20 @@ button{font-family:inherit;cursor:pointer}
 .howto h2{font-size:32px;margin-bottom:12px;color:#7c2d12}
 .howto li{font-size:18px;line-height:1.5;margin:7px 0 7px 22px}
 .end-title{font-size:72px;color:#fff3d6;text-shadow:0 3px 0 #b45309,0 7px 0 #7c2d12,0 14px 34px #000;text-align:center;font-variant:small-caps}
-.end-sub{font-size:22px;font-style:italic;color:#ffe9b0;margin:12px 0 22px;text-shadow:0 2px 8px #000;text-align:center;max-width:760px;line-height:1.4}
+.end-panel{margin-top:18px;width:880px;background:#1d0f42d9;border:2px solid #ffb52e88;border-radius:18px;padding:16px 22px;box-shadow:0 14px 30px #0009}
+.end-panel .row{display:flex;gap:18px;align-items:center}
+.end-panel .speech{flex:1;max-width:none;font-size:16px}
+.end-stats{display:flex;gap:14px;justify-content:center;margin-top:14px}
+.end-stat{background:#fff8e6;color:var(--ink);border-radius:12px;padding:8px 20px;text-align:center;min-width:150px}
+.end-stat .v{font-size:27px;font-weight:900;color:#b45309;line-height:1.1}
+.end-stat .k{font-size:12.5px;letter-spacing:.12em;font-weight:700;color:#8a6a45}
+.end-dealers{display:flex;gap:12px;justify-content:center;margin-top:14px}
+.end-dealer{width:150px;text-align:center;opacity:.45;filter:grayscale(.85)}
+.end-dealer.beaten{opacity:1;filter:none}
+.end-dealer img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #ffb52e}
+.end-dealer .nm{font-size:13.5px;font-weight:900;color:#ffe9b0;line-height:1.15}
+.end-dealer .st{font-size:12px;font-style:italic;color:#d8c7ff}
+.end-sub{font-size:21px;font-style:italic;color:#ffe9b0;margin:10px 0 4px;text-shadow:0 2px 8px #000;text-align:center;max-width:760px;line-height:1.4}
 /* ---------- duel layout ---------- */
 #duel{position:absolute;inset:0;z-index:10;display:none}
 #topbar{position:absolute;left:0;right:0;top:0;height:58px;display:flex;align-items:center;gap:18px;padding:0 18px;background:linear-gradient(#120826dd,#12082688);z-index:5}
@@ -96,8 +109,8 @@ button{font-family:inherit;cursor:pointer}
 .pcard .pow{position:absolute;right:-9px;top:-9px;width:36px;height:36px;border-radius:10px;background:linear-gradient(#ff7a5c,#d92c1c);border:3px solid #5f0f08;color:#fff;font-weight:900;font-size:19px;display:flex;align-items:center;justify-content:center;z-index:2;transform:rotate(4deg)}
 .pcard .art{height:56px;border-radius:10px;display:flex;align-items:center;justify-content:center;border:2px solid #0003;overflow:hidden;position:relative}
 .pcard.small .art{height:44px}
-.pcard.small .art svg{width:42px;height:42px}
-.pcard .art svg{width:50px;height:50px}
+
+.pcard .art img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;display:block}
 .pcard .nm{font-weight:900;font-size:14.5px;line-height:1.12;margin-top:5px;min-height:32px}
 .pcard.small .nm{font-size:13.5px;min-height:27px;margin-top:4px}
 .pcard .suit{font-size:10.5px;font-weight:900;letter-spacing:0;white-space:nowrap}
@@ -121,9 +134,9 @@ button{font-family:inherit;cursor:pointer}
 /* forged tells */
 .forge-stamp .stamp{transform:rotate(24deg) translate(2px,-3px);border-style:dashed}
 .forge-shadow .shadowbar{left:-11px;right:auto;width:80%;height:7px;bottom:3px;background:#0009;transform:skewX(-34deg)}
-.forge-shadow .art svg{filter:drop-shadow(-8px 6px 0 rgba(0,0,0,.45))}
-.forge-stripe .art{filter:hue-rotate(34deg) saturate(1.35)}
-.forge-stripe .art:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 13px,rgba(255,0,168,.24) 13px 19px,transparent 21px 35px)}
+.forge-shadow .art img{filter:drop-shadow(-7px 5px 0 rgba(0,0,0,.4))}
+.forge-stripe .art img{filter:hue-rotate(20deg) saturate(1.22)}
+.forge-stripe .art:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 0 44%,rgba(255,0,168,.13) 52%,transparent 62%)}
 .forge-spell .suit{letter-spacing:.05em}
 /* ---------- player zone / side ---------- */
 #player-zone{position:absolute;left:16px;top:460px;width:912px;height:248px;background:linear-gradient(#5b3418e6,#3a1c10f2);border:2px solid #8a5a2b;border-radius:16px;box-shadow:0 14px 28px #000a;padding:12px 16px}
@@ -140,7 +153,7 @@ button{font-family:inherit;cursor:pointer}
 #inspect h3{font-size:15px;letter-spacing:.14em;color:#b45309}
 #inspect-body{flex:1;display:flex;gap:14px;align-items:center;justify-content:center;padding:8px 0}
 #inspect .pcard{width:150px;height:212px}
-#inspect .pcard .art{height:88px}#inspect .pcard .art svg{width:74px;height:74px}
+#inspect .pcard .art{height:88px}
 #inspect .pcard .nm{font-size:17px}#inspect .pcard .ab{font-size:13.5px}
 #inspect-note{font-size:15px;line-height:1.4;color:#5b3a1a;min-height:42px}
 #inspect .btn{width:100%;margin-top:8px}
@@ -218,7 +231,14 @@ button{font-family:inherit;cursor:pointer}
 <div class="screen" id="end-screen" style="display:none">
   <div class="end-title" id="end-title"></div>
   <div class="end-sub" id="end-sub"></div>
-  <div class="owel-frame" style="width:170px;height:170px"><img src="assets/owel.jpg" alt="Owel the owl"></div>
+  <div class="end-panel">
+    <div class="row">
+      <div class="owel-frame" style="width:118px;height:118px;flex:none"><img src="assets/owel.jpg" alt="Owel the owl"></div>
+      <div class="speech" id="end-speech"></div>
+    </div>
+    <div class="end-stats" id="end-stats"></div>
+    <div class="end-dealers" id="end-dealers"></div>
+  </div>
   <div class="title-btns"><button class="btn" id="again-btn" style="font-size:22px;padding:13px 34px">↻ Play again</button></div>
 </div>
 
@@ -302,7 +322,7 @@ let G=null;
 function newDeck(){const d=[];for(let k=0;k<2;k++)for(const c of POOL)d.push({...c});return shuffle(d)}
 function startGame(){
  G={rival:0,playerHp:22,playerMax:22,round:0,coins:3,hand:[],deck:newDeck(),discard:[],
-    lanes:[[],[],[]],intent:[null,null,null],selected:-1,inspected:-1,shield:0,over:false,busy:false,called:0,caught:0};
+    lanes:[[],[],[]],intent:[null,null,null],selected:-1,inspected:-1,shield:0,over:false,busy:false,called:0,caught:0,roundsTotal:0,beaten:0};
  $("title-screen").style.display="none";$("end-screen").style.display="none";$("duel").style.display="block";
  draw(5);startDuel(true);
 }
@@ -321,7 +341,7 @@ function rivalCard(){
  return {...base,pow:base.pow+(G.rival>=3&&rnd()<.4?1:0),forged,tell:forged?pick(TELLS):null,burned:false,called:false};
 }
 function nextRound(){
- G.round++;G.coins=4;G.lanes=[[],[],[]];G.selected=-1;G.inspected=-1;G.shield=0;G.featured=ri(3);
+ G.round++;G.roundsTotal++;G.coins=4;G.lanes=[[],[],[]];G.selected=-1;G.inspected=-1;G.shield=0;G.featured=ri(3);
  const n=G.rival===0?2:3,lanes=shuffle([0,1,2]).slice(0,n);
  G.intent=[null,null,null];for(const l of lanes)G.intent[l]=rivalCard();
  if(G.round>1)draw(2);
@@ -342,7 +362,7 @@ function cardHTML(c,cls){
  const forge=c.forged?` forge-${c.tell}`:"";
  return `<div class="pcard ${cls||""}${forge}${c.burned?" burned":""}" data-suit="${c.suit}">
   <div class="cost">${c.cost}</div><div class="pow">${c.pow}</div>
-  <div class="art art-${c.suit}">${suit.icon}</div>
+  <div class="art art-${c.suit}"><img src="assets/art-${c.suit}.jpg" alt="${suit.name} artifact"></div>
   <div class="nm">${c.nm}</div>
   <div class="suit suit-${c.suit}">${suitName} ▸ ${SUITS[suit.beats].name}</div>
   <div class="ab">${c.ab||"A trusty artifact."}</div>
@@ -482,7 +502,7 @@ function endTurn(){if(G.busy||G.over)return;G.busy=true;render();
 function checkEnd(){
  if(G.rivalHp<=0){
   if(G.rival>=RIVALS.length-1)return endGame(true);
-  const beaten=RIVALS[G.rival];G.rival++;G.playerHp=Math.min(G.playerMax,G.playerHp+6);draw(2);
+  const beaten=RIVALS[G.rival];G.beaten++;G.rival++;G.playerHp=Math.min(G.playerMax,G.playerHp+6);draw(2);
   log(beaten.win+" (+6 life, draw 2)");beep(784,.2);setTimeout(()=>beep(1046,.25),160);
   startDuel(false);return true;
  }
@@ -492,6 +512,18 @@ function checkEnd(){
 function endGame(won){G.over=true;render();
  setTimeout(()=>{$("duel").style.display="none";$("end-screen").style.display="flex";
   $("end-title").textContent=won?"The Market Is Honest Again!":"Out of Lantern Light…";
+  if(won)G.beaten=RIVALS.length;
+  const score=G.beaten*1000+G.caught*250-Math.max(0,G.called-G.caught)*150+Math.max(0,G.playerHp)*20;
+  $("end-speech").innerHTML=won
+   ?"“Hoot hoot! Every stall is honest again, guest. The lanterns burn true, the drums beat fair — and this owl gets his satay. <b>You are the Night Market's sharpest eye.</b>”"
+   :`“Chin up, guest. <b>${RIVALS[G.rival].name}</b> keeps the till tonight, but we have seen their tells now. Inspect closer, counter smarter, and call only true fakes.”`;
+  $("end-stats").innerHTML=
+   `<div class="end-stat"><div class="v">${score}</div><div class="k">FINAL SCORE</div></div>
+    <div class="end-stat"><div class="v">${G.beaten} / 5</div><div class="k">DEALERS BEATEN</div></div>
+    <div class="end-stat"><div class="v">${G.caught} / ${G.called}</div><div class="k">FAKES CAUGHT</div></div>
+    <div class="end-stat"><div class="v">${G.roundsTotal}</div><div class="k">ROUNDS PLAYED</div></div>`;
+  $("end-dealers").innerHTML=RIVALS.map((r,i)=>
+   `<div class="end-dealer ${i<G.beaten?"beaten":""}">${r.face}<div class="nm">${r.name}</div><div class="st">${i<G.beaten?"✓ beaten fair":"still dealing…"}</div></div>`).join("");
   $("end-sub").textContent=won
    ?`All five dealers beaten, ${G.caught} forged cards caught out of ${G.called} calls. Madame Lintang's deck is ash, the stalls are fair, and Owel gets a whole skewer of satay. You win!`
    :`${RIVALS[G.rival].name} sweeps your coins into the till. But Owel has seen their tells now — inspect closer, counter smarter, and call only true fakes.`;
@@ -533,6 +565,6 @@ if(demo==="duel"||demo==="inspect"){startGame();
  render();
 }
 if(demo==="win"||demo==="lose"){startGame();G.rival=demo==="win"?4:2;G.called=9;G.caught=8;
- if(demo==="lose")G.playerHp=0;endGame(demo==="win")}
+ if(demo==="lose"){G.playerHp=0;G.beaten=2;G.roundsTotal=14}else G.roundsTotal=18;endGame(demo==="win")}
 </script>
 </body></html>
